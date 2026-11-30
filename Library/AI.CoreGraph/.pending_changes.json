@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "lastUpdate": "2026-11-16T16:00:10.821Z",
-  "totalChanges": 123,
+  "lastUpdate": "2026-11-18T13:49:57.344Z",
+  "totalChanges": 124,
   "changes": [
     {
       "type": "imported",
@@ -19,7 +19,7 @@
       "type": "domain_reload",
       "path": "",
       "oldPath": null,
-      "timestamp": "2026-11-16T15:31:58.377Z"
+      "timestamp": "2026-11-18T13:49:57.320Z"
     },
     {
       "type": "deleted",
@@ -541,7 +541,7 @@
       "type": "imported",
       "path": "Assets/Prefabs/HousePanel/Cottage.prefab",
       "oldPath": null,
-      "timestamp": "2026-11-16T13:02:27.767Z"
+      "timestamp": "2026-11-18T13:45:44.460Z"
     },
     {
       "type": "imported",
@@ -740,6 +740,12 @@
       "path": "Assets/Scenes/Playable.unity",
       "oldPath": null,
       "timestamp": "2026-11-16T16:00:06.193Z"
+    },
+    {
+      "type": "imported",
+      "path": "Assets/Shop Items/Cottage.png",
+      "oldPath": null,
+      "timestamp": "2026-11-18T13:48:47.301Z"
     }
   ]
 }
