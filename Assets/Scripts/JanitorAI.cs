@@ -5,17 +5,39 @@ using UnityEngine;
 
 public class JanitorAI : MonoBehaviour
 {
+    [Header("Movement")]
     public float moveSpeed = 2f;
     public float cleaningTime = 1.5f;
+
+    [Header("Animation")]
+    public Animator animator;
+
+    public string idleAnimation = "Idle";
+    public string forwardAnimation = "WalkingForward";
+    public string backwardAnimation = "WalkingBackward";
+    public string sidewaysAnimation = "WalkingSideways";
+    public string cleaningAnimation = "Cleaning";
+
+    // Grid direction mapping:
+    // Up = forward, Down = backward,
+    // Left and Right = sideways.
+    // Change these mappings if your sprite faces another direction.
 
     private JanitorCleaningArea cleaningArea;
     private GridManager gridManager;
     private bool isWorking;
+    private string currentAnimation = "";
 
     public void Initialize(JanitorCleaningArea area)
     {
         cleaningArea = area;
         gridManager = GridManager.Instance;
+    }
+
+    private void Awake()
+    {
+        if (animator == null)
+            animator = GetComponent<Animator>();
     }
 
     private IEnumerator Start()
@@ -29,6 +51,8 @@ public class JanitorAI : MonoBehaviour
 
         gridManager = GridManager.Instance;
 
+        PlayAnimation(idleAnimation);
+
         while (true)
         {
             if (cleaningArea == null)
@@ -38,6 +62,9 @@ public class JanitorAI : MonoBehaviour
 
             if (target == null)
             {
+                isWorking = false;
+                PlayAnimation(idleAnimation);
+
                 yield return new WaitForSeconds(1f);
                 continue;
             }
@@ -49,20 +76,53 @@ public class JanitorAI : MonoBehaviour
                 target.GridPosition
             );
 
-            if (path == null || path.Count == 0)
+            if (path == null)
             {
                 isWorking = false;
+                PlayAnimation(idleAnimation);
+
                 yield return new WaitForSeconds(0.5f);
                 continue;
             }
 
             bool reached = true;
+            Vector2Int previousCell = CurrentCell();
 
             foreach (Vector2Int cell in path)
             {
+                if (target == null ||
+                    !cleaningArea.IsTileInRange(
+                        new Vector3Int(
+                            target.GridPosition.x,
+                            target.GridPosition.y,
+                            0
+                        )))
+                {
+                    reached = false;
+                    break;
+                }
+
+                // Select animation based on grid movement.
+                Vector2Int direction = cell - previousCell;
+
+                if (direction == Vector2Int.up)
+                {
+                    PlayAnimation(forwardAnimation);
+                }
+                else if (direction == Vector2Int.down)
+                {
+                    PlayAnimation(backwardAnimation);
+                }
+                else if (direction == Vector2Int.left ||
+                         direction == Vector2Int.right)
+                {
+                    PlayAnimation(sidewaysAnimation);
+                }
+
                 Vector3 destination = CellCenter(cell);
 
-                while (Vector3.Distance(transform.position, destination) > 0.03f)
+                while (Vector3.Distance(
+                           transform.position, destination) > 0.03f)
                 {
                     if (target == null ||
                         !cleaningArea.IsTileInRange(
@@ -70,8 +130,7 @@ public class JanitorAI : MonoBehaviour
                                 target.GridPosition.x,
                                 target.GridPosition.y,
                                 0
-                            )
-                        ))
+                            )))
                     {
                         reached = false;
                         break;
@@ -90,10 +149,13 @@ public class JanitorAI : MonoBehaviour
                     break;
 
                 transform.position = destination;
+                previousCell = cell;
             }
 
             if (reached && target != null)
             {
+                PlayAnimation(cleaningAnimation);
+
                 yield return new WaitForSeconds(cleaningTime);
 
                 if (target != null)
@@ -101,13 +163,30 @@ public class JanitorAI : MonoBehaviour
             }
 
             isWorking = false;
+            PlayAnimation(idleAnimation);
+
             yield return new WaitForSeconds(0.2f);
         }
     }
 
+    private void PlayAnimation(string animationName)
+    {
+        if (animator == null ||
+            string.IsNullOrEmpty(animationName) ||
+            currentAnimation == animationName)
+        {
+            return;
+        }
+
+        animator.Play(animationName, 0, 0f);
+        currentAnimation = animationName;
+    }
+
     private Vector2Int CurrentCell()
     {
-        Vector3Int cell = gridManager.Grid.WorldToCell(transform.position);
+        Vector3Int cell =
+            gridManager.Grid.WorldToCell(transform.position);
+
         return new Vector2Int(cell.x, cell.y);
     }
 
@@ -140,7 +219,8 @@ public class JanitorAI : MonoBehaviour
             if (!cleaningArea.IsTileInRange(targetCell))
                 continue;
 
-            List<Vector2Int> path = FindPath(start, dirt.GridPosition);
+            List<Vector2Int> path =
+                FindPath(start, dirt.GridPosition);
 
             if (path == null)
                 continue;
@@ -164,13 +244,14 @@ public class JanitorAI : MonoBehaviour
                 gridManager.GetWalkablePathArray()
             );
 
-        // Permit the janitor's current cell as the starting point.
         walkable.Add(start);
 
         if (!walkable.Contains(goal))
             return null;
 
-        Queue<Vector2Int> queue = new Queue<Vector2Int>();
+        Queue<Vector2Int> queue =
+            new Queue<Vector2Int>();
+
         Dictionary<Vector2Int, Vector2Int> previous =
             new Dictionary<Vector2Int, Vector2Int>();
 
@@ -198,7 +279,9 @@ public class JanitorAI : MonoBehaviour
 
                 if (!walkable.Contains(next) ||
                     previous.ContainsKey(next))
+                {
                     continue;
+                }
 
                 previous[next] = current;
                 queue.Enqueue(next);
@@ -208,7 +291,9 @@ public class JanitorAI : MonoBehaviour
         if (!previous.ContainsKey(goal))
             return null;
 
-        List<Vector2Int> path = new List<Vector2Int>();
+        List<Vector2Int> path =
+            new List<Vector2Int>();
+
         Vector2Int step = goal;
 
         while (step != start)
