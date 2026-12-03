@@ -69,6 +69,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
     <Compile Include="Assets\Scripts\EconomyManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
+    <Compile Include="Assets\Scripts\CustomerVisualAnimator.cs" />
     <Compile Include="Assets\Scripts\PlaceableItem.cs" />
     <Compile Include="Assets\Scripts\DirtSpot.cs" />
     <Compile Include="Assets\Scripts\JanitorAI.cs" />

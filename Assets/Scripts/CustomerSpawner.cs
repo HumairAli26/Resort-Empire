@@ -1,156 +1,298 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class CustomerSpawner : MonoBehaviour
 {
-    [Header("Spawn Points")]
-    [Tooltip("Guests spawn at a random one of these. Each is snapped to the nearest grid cell center.")]
-    public Transform[] spawnPoints;
+    [Header("Customer Prefab")]
+    public GameObject customerPrefab;
 
-    [Header("NPC Settings")]
-    [Tooltip("Add as many guest prefabs as you like. One is picked at random for each spawn.")]
-    public GameObject[] npcPrefabs;
-    [Tooltip("Avoid spawning the same prefab twice in a row (when you have more than one).")]
-    public bool avoidRepeats = true;
+    [Header("Customer Sprites")]
+    [Tooltip("Default/front-facing sprite for each customer.")]
+    public Sprite[] customerSprites;
 
-    [Header("Spawn Settings")]
-    [Tooltip("Seconds between spawn ATTEMPTS. Whether one succeeds depends on resort appeal.")]
-    public float spawnInterval = 3f;
-    public int maxNPCs = 10;
+    [Tooltip("Side-facing sprite at the SAME index as its default sprite.")]
+    public Sprite[] sideFacingSprites;
 
-    [Header("Guest Likes")]
-    public int minLikes = 2;
-    public int maxLikes = 3;
-    public Vector2 strengthRange = new(0.6f, 1.4f);
-
-    [Header("Appeal")]
-    [Tooltip("Total appeal of one facility type beyond this adds nothing. A normal facility has appeal 1.")]
-    public float appealCap = 3f;
-    [Tooltip("Max guests = total facility capacity x this (never above Max NPCs).")]
-    public float capacityMultiplier = 1.5f;
-
-    [Header("Day visitors vs overnight guests")]
-    [Range(0f, 1f), Tooltip("Chance a guest wants a room, if one is free.")]
-    public float overnightChance = 0.4f;
-    public Vector2Int dayCash = new(500, 750);
-    public Vector2Int overnightCash = new(1000, 2500);
-
-    [Header("Resort Entry Settings")]
+    [Header("Grid References")]
     public Grid grid;
     public GridManager gridManager;
-    public Vector2Int resortEntryCell;
 
-    private int currentNPCs = 0;
-    private int lastPrefabIndex = -1;
-    private readonly List<FacilityType> availableTypes = new();
+    [Header("Spawn Settings")]
+    public Transform spawnPoint;
+    public float spawnInterval = 5f;
+    public int maxCustomers = 10;
+    public bool spawnOnStart = true;
+
+    [Header("Guest AI")]
+    public bool useGuestAI = true;
+
+    [Range(0, 100)]
+    public int overnightGuestChance = 20;
+
+    public Vector2Int startingCashRange = new Vector2Int(100, 300);
+
+    public int minLikes = 1;
+    public int maxLikes = 3;
+
+    public Vector2 likeStrengthRange = new Vector2(0.5f, 1.5f);
+
+    [Header("Movement")]
+    [Tooltip("Testing only. GuestBrain controls real guest destinations.")]
+    public bool autoWander = false;
+
+    [Header("Animation")]
+    public bool addVisualAnimatorIfMissing = true;
+
+    private readonly List<CustomerMovement> activeCustomers =
+        new List<CustomerMovement>();
+
+    private float spawnTimer;
 
     private void Start()
     {
-        InvokeRepeating(nameof(SpawnNPC), 1f, spawnInterval);
-    }
+        if (gridManager == null)
+            gridManager = GridManager.Instance;
 
-    /// 0..1: how attractive the resort is to a guest with these likes.
-    float Appeal(List<GuestBrain.Like> likes)
-    {
-        float sum = 0f;
-        foreach (var l in likes)
+        if (grid == null && gridManager != null)
         {
-            float a = Mathf.Min(FacilityRegistry.AppealOfType(l.type), appealCap);
-            sum += l.strength * a / Mathf.Max(0.01f, appealCap);
+            grid = gridManager.GetComponent<Grid>();
+
+            if (grid == null)
+                grid = FindFirstObjectByType<Grid>();
         }
-        return Mathf.Clamp01(sum / Mathf.Max(1, likes.Count));
-    }
 
-    /// Random prefab from the list, skipping empty slots and (optionally) the last one used.
-    GameObject PickPrefab()
-    {
-        var valid = new List<int>();
-        for (int i = 0; i < npcPrefabs.Length; i++)
-            if (npcPrefabs[i] != null) valid.Add(i);
-        if (valid.Count == 0) return null;
-
-        if (avoidRepeats && valid.Count > 1) valid.Remove(lastPrefabIndex);
-
-        lastPrefabIndex = valid[Random.Range(0, valid.Count)];
-        return npcPrefabs[lastPrefabIndex];
-    }
-
-    /// Random spawn point, skipping empty slots. Returns null if none are valid.
-    Transform PickSpawnPoint()
-    {
-        if (spawnPoints == null || spawnPoints.Length == 0) return null;
-
-        var valid = new List<Transform>();
-        foreach (var p in spawnPoints)
-            if (p != null) valid.Add(p);
-
-        if (valid.Count == 0) return null;
-        return valid[Random.Range(0, valid.Count)];
-    }
-
-    private void SpawnNPC()
-    {
-        if (npcPrefabs == null || npcPrefabs.Length == 0) { Debug.LogWarning("No NPC prefabs assigned!"); return; }
-        if (grid == null) { Debug.LogWarning("Grid is not assigned on the spawner!"); return; }
-
-        Transform spawnPoint = PickSpawnPoint();
-        if (spawnPoint == null) { Debug.LogWarning("No spawn points assigned!"); return; }
-
-        int cap = Mathf.Min(maxNPCs, Mathf.CeilToInt(FacilityRegistry.TotalCapacity() * capacityMultiplier));
-        if (currentNPCs >= cap) return;
-
-        // 1. Roll who is thinking about visiting, and decide if your resort tempts them.
-        FacilityRegistry.GetLikeableTypes(availableTypes);
-        if (availableTypes.Count == 0) return;   // nothing built for guests to enjoy: nobody comes
-        var likes = GuestBrain.RollLikes(availableTypes, minLikes, maxLikes, strengthRange);
-        if (Random.value > Appeal(likes)) return;
-
-        // 2. Overnight guest (needs a free room they can afford) or day visitor.
-        Facility room = null;
-        int cash = Random.Range(dayCash.x, dayCash.y + 1);
-        if (Random.value < overnightChance)
+        if (gridManager == null)
         {
-            var free = FacilityRegistry.FindFreeRoom();
-            int richCash = Random.Range(overnightCash.x, overnightCash.y + 1);
-            if (free != null && free.price <= richCash && free.TryEnter())
+            Debug.LogError(
+                "CustomerSpawner: GridManager is missing.", this);
+            return;
+        }
+
+        if (grid == null)
+        {
+            Debug.LogError(
+                "CustomerSpawner: Grid is missing.", this);
+            return;
+        }
+
+        if (spawnOnStart)
+            SpawnCustomer();
+
+        spawnTimer = spawnInterval;
+    }
+
+    private void Update()
+    {
+        RemoveFinishedReferences();
+
+        if (customerPrefab == null ||
+            spawnPoint == null ||
+            customerSprites == null ||
+            customerSprites.Length == 0)
+            return;
+
+        spawnTimer -= Time.deltaTime;
+
+        if (spawnTimer <= 0f)
+        {
+            if (activeCustomers.Count < maxCustomers)
+                SpawnCustomer();
+
+            spawnTimer = Mathf.Max(0.1f, spawnInterval);
+        }
+    }
+
+    public void SpawnCustomer()
+    {
+        if (customerPrefab == null ||
+            spawnPoint == null ||
+            grid == null ||
+            gridManager == null)
+        {
+            Debug.LogWarning(
+                "CustomerSpawner: Assign prefab, spawn point, Grid " +
+                "and GridManager.", this);
+            return;
+        }
+
+        if (customerSprites == null ||
+            customerSprites.Length == 0)
+        {
+            Debug.LogWarning(
+                "CustomerSpawner: Add customer sprites.", this);
+            return;
+        }
+
+        RemoveFinishedReferences();
+
+        if (activeCustomers.Count >= maxCustomers)
+            return;
+
+        GameObject customer = Instantiate(
+            customerPrefab,
+            spawnPoint.position,
+            spawnPoint.rotation);
+
+        CustomerMovement movement =
+            customer.GetComponent<CustomerMovement>();
+
+        if (movement == null)
+        {
+            Debug.LogError(
+                "Customer prefab needs CustomerMovement on its root.",
+                customer);
+            Destroy(customer);
+            return;
+        }
+
+        SpriteRenderer spriteRenderer =
+            customer.GetComponentInChildren<SpriteRenderer>(true);
+
+        if (spriteRenderer == null)
+        {
+            Debug.LogError(
+                "Customer prefab needs a child SpriteRenderer.",
+                customer);
+            Destroy(customer);
+            return;
+        }
+
+        // Select a customer identity and its matching side sprite.
+        int index = Random.Range(0, customerSprites.Length);
+        Sprite normalSprite = customerSprites[index];
+
+        Sprite sideSprite = null;
+
+        if (sideFacingSprites != null &&
+            index < sideFacingSprites.Length)
+        {
+            sideSprite = sideFacingSprites[index];
+        }
+
+        if (normalSprite == null)
+        {
+            Debug.LogWarning(
+                "CustomerSpawner: A default sprite is missing at index " +
+                index + ".", this);
+            Destroy(customer);
+            return;
+        }
+
+        spriteRenderer.sprite = normalSprite;
+
+        if (addVisualAnimatorIfMissing)
+        {
+            CustomerVisualAnimator visual =
+                customer.GetComponent<CustomerVisualAnimator>();
+
+            if (visual == null)
+                visual = customer.AddComponent<CustomerVisualAnimator>();
+
+            visual.Initialize(
+                spriteRenderer,
+                normalSprite,
+                sideSprite);
+        }
+
+        // Preserve the existing pathfinding setup.
+        movement.Setup(this, grid, gridManager);
+        activeCustomers.Add(movement);
+
+        if (useGuestAI)
+        {
+            GuestBrain guestBrain = customer.GetComponent<GuestBrain>();
+
+            if (guestBrain == null)
             {
-                room = free; cash = richCash;
+                Debug.LogError(
+                    "Customer prefab needs GuestBrain for guest AI.",
+                    customer
+                );
+
+                Destroy(customer);
+                activeCustomers.Remove(movement);
+                return;
             }
-        }
 
-        // 3. Spawn at the chosen point, snapped to a grid cell center.
-        GameObject prefab = PickPrefab();
-        if (prefab == null)
+            List<FacilityType> availableTypes = new List<FacilityType>();
+            FacilityRegistry.GetLikeableTypes(availableTypes);
+
+            List<GuestBrain.Like> likes = GuestBrain.RollLikes(
+                availableTypes,
+                minLikes,
+                maxLikes,
+                likeStrengthRange
+            );
+
+            Facility bookedRoom = null;
+
+            bool wantsRoom = Random.Range(0, 100) < overnightGuestChance;
+
+            if (wantsRoom)
+            {
+                Facility room = FacilityRegistry.FindFreeRoom();
+
+                if (room != null && room.TryEnter())
+                {
+                    bookedRoom = room;
+                }
+            }
+
+            int startingCash = Random.Range(
+                startingCashRange.x,
+                startingCashRange.y + 1
+            );
+
+            guestBrain.Init(
+                spawnPoint.position,
+                spawnPoint.position,
+                startingCash,
+                likes,
+                bookedRoom
+            );
+        }
+        else if (autoWander)
         {
-            Debug.LogWarning("All NPC prefab slots are empty!");
-            if (room != null) room.Leave();
-            return;
+            StartCoroutine(WanderCustomer(movement));
         }
-
-        Vector3Int spawnCell = grid.WorldToCell(spawnPoint.position);
-        Vector3 spawnWorld = grid.GetCellCenterWorld(spawnCell);
-
-        GameObject newNPC = Instantiate(prefab, spawnWorld, Quaternion.identity);
-        var move = newNPC.GetComponent<CustomerMovement>();
-        var brain = newNPC.GetComponent<GuestBrain>();
-        if (move == null || brain == null)
-        {
-            Debug.LogWarning("NPC prefab needs CustomerMovement and GuestBrain.");
-            if (room != null) room.Leave();
-            Destroy(newNPC);
-            return;
-        }
-
-        currentNPCs++;
-        Vector3 entryWorld = grid.GetCellCenterWorld(new Vector3Int(resortEntryCell.x, resortEntryCell.y, 0));
-        move.Setup(this, grid, gridManager);
-        brain.Init(entryWorld, spawnWorld, cash, likes, room);
-        GameStatsManager.Instance.AddVisitor();
     }
 
+    // Called by CustomerMovement.Finish().
     public void NPCFinished(CustomerMovement npc)
     {
-        currentNPCs = Mathf.Max(0, currentNPCs - 1);
-        GameStatsManager.Instance.RemoveVisitor();
+        if (npc != null)
+            activeCustomers.Remove(npc);
+    }
+
+    private void RemoveFinishedReferences()
+    {
+        activeCustomers.RemoveAll(customer => customer == null);
+    }
+
+    public int GetActiveCustomerCount()
+    {
+        RemoveFinishedReferences();
+        return activeCustomers.Count;
+    }
+
+    private IEnumerator WanderCustomer(CustomerMovement customer)
+    {
+        while (customer != null)
+        {
+            if (!customer.IsMoving)
+            {
+                bool started = customer.WalkToRandomTile(null);
+
+                if (!started)
+                    yield return new WaitForSeconds(2f);
+                else
+                    yield return null;
+            }
+            else
+            {
+                yield return null;
+            }
+        }
     }
 }
