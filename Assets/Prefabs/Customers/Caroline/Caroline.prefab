@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5328361528704620212}
   - component: {fileID: 2636487499255756436}
   - component: {fileID: 4029570996172388167}
+  - component: {fileID: -4539741379194345489}
   m_Layer: 0
   m_Name: Caroline
   m_TagString: Untagged
@@ -153,3 +154,22 @@ MonoBehaviour:
   debugLog: 1
   likes: []
   isOvernight: 0
+--- !u!114 &-4539741379194345489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4409252962464714938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6882a619592b7724192cda01b67fb32e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CustomerVisualAnimator
+  bobHeight: 0.035
+  bobSpeed: 8
+  idleBobAmount: 0.01
+  walkTilt: 4
+  directionThreshold: 0.01
+  animateScale: 1
+  scaleAmount: 0.025

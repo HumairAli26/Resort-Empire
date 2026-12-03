@@ -20,16 +20,6 @@ public class CustomerMovement : MonoBehaviour
     [Header("Movement")]
     public float moveSpeed = 2f;
 
-    [Header("Animation")]
-    [Tooltip("Animator used for the walking animations.")]
-    public Animator animator;
-
-    [Tooltip("Animator parameter for normal/forward walking.")]
-    public string forwardWalkParameter = "IsWalkingForward";
-
-    [Tooltip("Animator parameter for backward walking.")]
-    public string backwardWalkParameter = "IsWalkingBackward";
-
     // References
     private CustomerSpawner spawner;
     private Grid grid;
@@ -69,24 +59,9 @@ public class CustomerMovement : MonoBehaviour
         grid = g;
         gridManager = gm;
 
-        // Try to find Animator on this object.
-        if (animator == null)
-        {
-            animator = GetComponent<Animator>();
-        }
-
-        // If Animator is not on this object,
-        // search the children.
-        if (animator == null)
-        {
-            animator = GetComponentInChildren<Animator>();
-        }
 
         // Store starting position.
         previousPosition = transform.position;
-
-        // Start idle.
-        SetIdleAnimation();
 
         // Validation
         if (grid == null)
@@ -100,14 +75,6 @@ public class CustomerMovement : MonoBehaviour
         {
             Debug.LogWarning(
                 $"{name}: CustomerMovement has no GridManager reference."
-            );
-        }
-
-        if (animator == null)
-        {
-            Debug.LogWarning(
-                $"{name}: No Animator was found. " +
-                "Movement will work, but animations will not."
             );
         }
     }
@@ -136,7 +103,7 @@ public class CustomerMovement : MonoBehaviour
 
         previousPosition = transform.position;
 
-        SetWalkingAnimation();
+        //SetWalkingAnimation();
     }
 
 
@@ -259,7 +226,7 @@ public class CustomerMovement : MonoBehaviour
                 $"{start} to {goal}."
             );
 
-            SetIdleAnimation();
+            //SetIdleAnimation();
 
             return false;
         }
@@ -311,7 +278,7 @@ public class CustomerMovement : MonoBehaviour
 
         previousPosition = transform.position;
 
-        SetWalkingAnimation();
+        //SetWalkingAnimation();
 
         return true;
     }
@@ -410,14 +377,6 @@ public class CustomerMovement : MonoBehaviour
             );
 
         // -----------------------------------------------------
-        // UPDATE ANIMATION DIRECTION
-        // -----------------------------------------------------
-
-        UpdateWalkingDirection(
-            movementDirection
-        );
-
-        // -----------------------------------------------------
         // CHECK TARGET
         // -----------------------------------------------------
 
@@ -442,7 +401,7 @@ public class CustomerMovement : MonoBehaviour
 
         if (waypoints.Count == 0)
         {
-            SetIdleAnimation();
+            //SetIdleAnimation();
 
             Action callback = onArrived;
 
@@ -451,100 +410,6 @@ public class CustomerMovement : MonoBehaviour
             callback?.Invoke();
         }
     }
-
-
-    // =========================================================
-    // ANIMATION DIRECTION
-    // =========================================================
-
-    /// <summary>
-    /// Determines whether the NPC is walking forward
-    /// or backward based on its movement direction.
-    ///
-    /// For this setup:
-    ///
-    /// Positive Y = forward/up
-    /// Negative Y = backward/down
-    ///
-    /// X movement uses the forward animation.
-    /// </summary>
-    private void UpdateWalkingDirection(Vector3 direction)
-    {
-        if (animator == null)
-        {
-            return;
-        }
-
-        // Ignore tiny movement.
-        if (direction.sqrMagnitude < 0.0001f)
-        {
-            return;
-        }
-
-        bool walkingBackward = direction.y < -0.01f;
-
-        bool walkingForward = direction.y >= -0.01f;
-
-        // Forward animation
-        animator.SetBool(
-            forwardWalkParameter,
-            walkingForward
-        );
-
-        // Backward animation
-        animator.SetBool(
-            backwardWalkParameter,
-            walkingBackward
-        );
-    }
-
-
-    // =========================================================
-    // START WALKING
-    // =========================================================
-
-    private void SetWalkingAnimation()
-    {
-        if (animator == null)
-        {
-            return;
-        }
-
-        // Initially use forward animation.
-        animator.SetBool(
-            forwardWalkParameter,
-            true
-        );
-
-        animator.SetBool(
-            backwardWalkParameter,
-            false
-        );
-    }
-
-
-    // =========================================================
-    // IDLE
-    // =========================================================
-
-    private void SetIdleAnimation()
-    {
-        if (animator == null)
-        {
-            return;
-        }
-
-        animator.SetBool(
-            forwardWalkParameter,
-            false
-        );
-
-        animator.SetBool(
-            backwardWalkParameter,
-            false
-        );
-    }
-
 
     // =========================================================
     // FINISH
@@ -555,7 +420,7 @@ public class CustomerMovement : MonoBehaviour
         waypoints.Clear();
         onArrived = null;
 
-        SetIdleAnimation();
+        //SetIdleAnimation();
 
         if (spawner != null)
         {
