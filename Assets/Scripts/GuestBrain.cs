@@ -22,7 +22,7 @@ public class GuestBrain : MonoBehaviour
 
     [Header("Behaviour")]
     public float cravingPerSecond = 3f;
-    public float seekThreshold = 40f;
+    public float seekThreshold = 20f;
     public float leaveMood = 20f;
     public float graceSeconds = 20f;
 
