@@ -44,6 +44,10 @@ public class CustomerMovement : MonoBehaviour
     };
 
     public bool IsMoving => waypoints.Count > 0;
+    // Direction of the customer's current movement in world space.
+    public Vector3 MovementDirection { get; private set; }
+
+    public Vector3 LastMovementDirection { get; private set; }
 
 
     // =========================================================
@@ -364,6 +368,11 @@ public class CustomerMovement : MonoBehaviour
         // -----------------------------------------------------
 
         Vector3 movementDirection = target - transform.position;
+        if (movementDirection.sqrMagnitude > 0.000001f)
+        {
+            MovementDirection = movementDirection.normalized;
+            LastMovementDirection = MovementDirection;
+        }
 
         // -----------------------------------------------------
         // MOVE
