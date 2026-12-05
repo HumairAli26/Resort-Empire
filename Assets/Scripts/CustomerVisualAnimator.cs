@@ -12,11 +12,21 @@ public class CustomerVisualAnimator : MonoBehaviour
     public Sprite defaultSprite;
     public Sprite sideFacingSprite;
 
-    [Tooltip("Screen-horizontal movement must exceed this fraction of vertical movement.")]
-    public float horizontalDirectionRatio = 1.2f;
+    [Tooltip("Screen-horizontal movement must exceed (screen-vertical * ratio) to use sideFacingSprite.")]
+    public float horizontalDirectionRatio = 1.75f;
+
+    [Tooltip("Prevents rapid flickering between defaultSprite and sideFacingSprite.")]
+    [Range(0f, 0.5f)]
+    public float directionHysteresis = 0.15f;
+
+    [Tooltip("Minimum screen-space X delta (in pixels) required to update left/right facing.")]
+    public float minHorizontalScreenDelta = 2f;
 
     [Tooltip("Enable if the side sprite's original artwork faces left.")]
     public bool sideSpriteFacesLeft;
+
+    [Tooltip("Flip this if left/right facing is still reversed.")]
+    public bool invertFlipX;
 
     [Header("Optional Scale Animation")]
     public bool animateScale = true;
@@ -25,6 +35,7 @@ public class CustomerVisualAnimator : MonoBehaviour
     private CustomerMovement movement;
     private SpriteRenderer spriteRenderer;
     private Transform visualTransform;
+    private Camera cachedCamera;
 
     private Vector3 initialPosition;
     private Vector3 initialScale;
@@ -39,10 +50,9 @@ public class CustomerVisualAnimator : MonoBehaviour
         Sprite normalSprite,
         Sprite sideSprite)
     {
-        spriteRenderer = renderer;
-
-        if (spriteRenderer == null)
-            spriteRenderer = GetComponentInChildren<SpriteRenderer>(true);
+        spriteRenderer = renderer != null
+            ? renderer
+            : GetComponentInChildren<SpriteRenderer>(true);
 
         if (spriteRenderer == null)
         {
@@ -52,6 +62,7 @@ public class CustomerVisualAnimator : MonoBehaviour
 
         movement = GetComponent<CustomerMovement>();
         visualTransform = spriteRenderer.transform;
+        cachedCamera = Camera.main;
 
         defaultSprite = normalSprite != null
             ? normalSprite
@@ -95,6 +106,9 @@ public class CustomerVisualAnimator : MonoBehaviour
         if (movement == null)
             movement = GetComponent<CustomerMovement>();
 
+        if (cachedCamera == null)
+            cachedCamera = Camera.main;
+
         bool walking = movement != null && movement.IsMoving;
 
         if (walking)
@@ -104,9 +118,13 @@ public class CustomerVisualAnimator : MonoBehaviour
         {
             spriteRenderer.sprite = sideFacingSprite;
 
-            // Flip only the side sprite.
-            spriteRenderer.flipX =
-                sideSpriteFacesLeft ? !facingLeft : facingLeft;
+            bool flip = sideSpriteFacesLeft ? !facingLeft : facingLeft;
+            if (invertFlipX)
+                flip = !flip;
+            if (visualTransform.lossyScale.x < 0f)
+                flip = !flip;
+
+            spriteRenderer.flipX = flip;
         }
         else
         {
@@ -120,17 +138,18 @@ public class CustomerVisualAnimator : MonoBehaviour
 
     private void UpdateFacing(Vector3 worldDirection)
     {
-        Camera cam = Camera.main;
+        if (worldDirection.sqrMagnitude < 0.00001f)
+            return;
 
         Vector3 screenDirection;
 
-        if (cam != null)
+        if (cachedCamera != null)
         {
             Vector3 screenOrigin =
-                cam.WorldToScreenPoint(transform.position);
+                cachedCamera.WorldToScreenPoint(transform.position);
 
             Vector3 screenTarget =
-                cam.WorldToScreenPoint(transform.position + worldDirection);
+                cachedCamera.WorldToScreenPoint(transform.position + worldDirection);
 
             screenDirection = screenTarget - screenOrigin;
         }
@@ -140,17 +159,30 @@ public class CustomerVisualAnimator : MonoBehaviour
         }
 
         float horizontal = Mathf.Abs(screenDirection.x);
-        float vertical = Mathf.Abs(screenDirection.y);
+        float vertical = Mathf.Max(0.0001f, Mathf.Abs(screenDirection.y));
+        float ratio = horizontal / vertical;
 
-        // Up/down on screen always uses the default sprite.
-        if (vertical >= horizontal / Mathf.Max(0.01f, horizontalDirectionRatio))
+        float baseRatio = Mathf.Max(0.05f, horizontalDirectionRatio);
+        float enterSide = baseRatio + directionHysteresis;
+        float exitSide = Mathf.Max(0.05f, baseRatio - directionHysteresis);
+
+        if (sideFacingSprite == null)
         {
             isSideFacing = false;
-            return;
+        }
+        else if (!isSideFacing && ratio >= enterSide)
+        {
+            isSideFacing = true;
+        }
+        else if (isSideFacing && ratio <= exitSide)
+        {
+            isSideFacing = false;
         }
 
-        isSideFacing = sideFacingSprite != null;
-        facingLeft = screenDirection.x < 0f;
+        if (horizontal >= minHorizontalScreenDelta)
+        {
+            facingLeft = screenDirection.x < 0f;
+        }
     }
 
     private void AnimateBobbing(bool walking)

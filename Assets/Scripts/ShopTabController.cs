@@ -47,4 +47,25 @@ public class ShopTabController : MonoBehaviour
         }
         
     }
+
+    public void CloseCategoryTab(int panelIndex)
+    {
+        gameObject.SetActive(true);
+
+        /*for(int i = 0; i < subPanels.Length; i++)
+        {
+            if(subPanels[i] != null)
+            {
+                subPanels[i].SetActive(false);
+            }
+        }*/
+
+        if(panelIndex >=0 && panelIndex < subPanels.Length )
+        {
+            if(subPanels[panelIndex].activeSelf)
+            {
+                subPanels[panelIndex].SetActive(false);
+            }
+        }
+    }
 }
