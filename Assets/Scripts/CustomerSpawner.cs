@@ -20,9 +20,17 @@ public class CustomerSpawner : MonoBehaviour
 
     [Header("Spawn Settings")]
     public Transform spawnPoint;
-    public float spawnInterval = 5f;
+    [Tooltip("Optional reception spot for overnight check-in. Falls back to finding 'Resort_Reception' in the scene.")]
+    public Transform receptionSpot;
+    [Tooltip("Minimum seconds between spawn attempts.")]
+    public float minSpawnInterval = 5f;
+    [Tooltip("Maximum seconds between spawn attempts.")]
+    public float maxSpawnInterval = 11f;
+    [Tooltip("Chance (0..1) that a spawn tick is skipped so arrivals feel irregular.")]
+    [Range(0f, 0.8f)]
+    public float skipSpawnChance = 0.35f;
     public int maxCustomers = 10;
-    public bool spawnOnStart = true;
+    public bool spawnOnStart = false;
 
     [Header("Guest AI")]
     public bool useGuestAI = true;
@@ -30,7 +38,8 @@ public class CustomerSpawner : MonoBehaviour
     [Range(0, 100)]
     public int overnightGuestChance = 20;
 
-    public Vector2Int startingCashRange = new Vector2Int(100, 300);
+    [Tooltip("Large starting cash so guests can easily afford facilities and room checkout.")]
+    public Vector2Int startingCashRange = new Vector2Int(2000, 5000);
 
     public int minLikes = 1;
     public int maxLikes = 3;
@@ -62,6 +71,13 @@ public class CustomerSpawner : MonoBehaviour
                 grid = FindFirstObjectByType<Grid>();
         }
 
+        if (receptionSpot == null)
+        {
+            GameObject receptionObj = GameObject.Find("Resort_Reception");
+            if (receptionObj != null)
+                receptionSpot = receptionObj.transform;
+        }
+
         if (gridManager == null)
         {
             Debug.LogError(
@@ -79,7 +95,7 @@ public class CustomerSpawner : MonoBehaviour
         if (spawnOnStart)
             SpawnCustomer();
 
-        spawnTimer = spawnInterval;
+        spawnTimer = GetNextSpawnDelay();
     }
 
     private void Update()
@@ -96,11 +112,20 @@ public class CustomerSpawner : MonoBehaviour
 
         if (spawnTimer <= 0f)
         {
-            if (activeCustomers.Count < maxCustomers)
+            bool skipThisTick = Random.value < skipSpawnChance;
+
+            if (!skipThisTick && activeCustomers.Count < maxCustomers)
                 SpawnCustomer();
 
-            spawnTimer = Mathf.Max(0.1f, spawnInterval);
+            spawnTimer = GetNextSpawnDelay();
         }
+    }
+
+    private float GetNextSpawnDelay()
+    {
+        float minDelay = Mathf.Max(0.2f, minSpawnInterval);
+        float maxDelay = Mathf.Max(minDelay, maxSpawnInterval);
+        return Random.Range(minDelay, maxDelay);
     }
 
     public void SpawnCustomer()
@@ -173,7 +198,7 @@ public class CustomerSpawner : MonoBehaviour
         if (normalSprite == null)
         {
             Debug.LogWarning(
-                "CustomerSpawner: A default sprite is missing at index " +
+                "Customer default sprite is missing at index " +
                 index + ".", this);
             Destroy(customer);
             return;
@@ -239,17 +264,17 @@ public class CustomerSpawner : MonoBehaviour
                 }
             }
 
-            int startingCash = Random.Range(
-                startingCashRange.x,
-                startingCashRange.y + 1
-            );
+            int minCash = Mathf.Max(0, startingCashRange.x);
+            int maxCash = Mathf.Max(minCash, startingCashRange.y);
+            int startingCash = Random.Range(minCash, maxCash + 1);
 
             guestBrain.Init(
                 spawnPoint.position,
                 spawnPoint.position,
                 startingCash,
                 likes,
-                bookedRoom
+                bookedRoom,
+                receptionSpot
             );
         }
         else if (autoWander)
