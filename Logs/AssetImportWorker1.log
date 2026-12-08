@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.6f1-732c1ec89f18' branch; Version is '6000.3.6f1 (bbb010bdb8a3) revision 12300304'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 64863 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-humai" at "2026-12-08T13:07:31.903024Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-07T12:46:13Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-humai" at "2026-12-07T12:46:13.1521241Z"
+Date: 2026-12-08T13:07:31Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Unity.exe
@@ -19,7 +19,7 @@ D:/Game Dev/Resort Empire
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-65022
+63482
 -licensingIpc
 LicenseClient-humai
 -job-worker-count
@@ -67,16 +67,16 @@ D:/Game Dev/Resort Empire
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [23876]  Target information:
+Player connection [19012]  Target information:
 
-Player connection [23876]  * "[IP] 192.168.83.1 [Port] 0 [Flags] 2 [Guid] 1114451711 [EditorId] 1114451711 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [19012]  * "[IP] 192.168.83.1 [Port] 0 [Flags] 2 [Guid] 2213297837 [EditorId] 2213297837 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [23876]  * "[IP] 192.168.19.1 [Port] 0 [Flags] 2 [Guid] 1114451711 [EditorId] 1114451711 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [19012]  * "[IP] 192.168.19.1 [Port] 0 [Flags] 2 [Guid] 2213297837 [EditorId] 2213297837 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [23876]  * "[IP] 192.168.1.123 [Port] 0 [Flags] 2 [Guid] 1114451711 [EditorId] 1114451711 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [19012]  * "[IP] 192.168.1.123 [Port] 0 [Flags] 2 [Guid] 2213297837 [EditorId] 2213297837 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [23876] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [23876] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [19012] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19012] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -88,8 +88,8 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 15.99 ms, found 5 plugins.
-Preloading 1 native plugins for Editor in 3.98 ms.
+Refreshing native plugins compatible for Editor in 12.65 ms, found 5 plugins.
+Preloading 1 native plugins for Editor in 4.16 ms.
 Initialize engine version: 6000.3.6f1 (bbb010bdb8a3)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path D:/Game Dev/Resort Empire/Assets
@@ -111,14 +111,14 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/E
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              6bd8b0bf1f684825b3f78114a4e1a9dc
+  Session Id:              15b3cd94a2324f4d8ec48d32f74012df
   Correlation Id:          4c9dbf72071eacd76e50e07384683ef0
-  External correlation Id: 3798694327966484811
+  External correlation Id: 2972623854371205279
   Machine Id:              Du9is2DkLR7bDe9JONnBjenM6dY=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-humai" (connect: 0.00s, validation: 0.01s, handshake: 8.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-humai-notifications" at "2026-12-07T12:46:21.1648243Z"
-[Licensing::Module] Licensing Background thread has ended after 8.01s
-[Licensing::Module] Licensing is initialized (took 5.49s).
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-humai" (connect: 0.00s, validation: 0.40s, handshake: 5.34s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-humai-notifications" at "2026-12-08T13:07:37.6410528Z"
+[Licensing::Module] Licensing Background thread has ended after 5.74s
+[Licensing::Module] Licensing is initialized (took 2.28s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 18968372494550-UnityPersXXXX
@@ -134,8 +134,8 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/E
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/AppleTVSupport/UnityEditor.AppleTV.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 5.536544 seconds.
-- Loaded All Assemblies, in  7.061 seconds
+Registered in 2.314887 seconds.
+- Loaded All Assemblies, in  3.573 seconds
 Native extension for LinuxStandalone target not found
 [usbmuxd] Start listen thread
 [usbmuxd] Listen thread started
@@ -144,7 +144,7 @@ Native extension for AppleTV target not found
 [usbmuxd] Listen thread started
 Native extension for iOS target not found
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 895 ms
+Android Extension - Scanning For ADB Devices 731 ms
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 Failed to load: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
@@ -156,35 +156,35 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.601 seconds
-Domain Reload Profiling: 9644ms
-	BeginReloadAssembly (471ms)
+- Finished resetting the current domain, in  3.018 seconds
+Domain Reload Profiling: 6575ms
+	BeginReloadAssembly (374ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (2ms)
-	RebuildCommonClasses (113ms)
-	RebuildNativeTypeToScriptingClass (43ms)
-	initialDomainReloadingComplete (5743ms)
-	LoadAllAssembliesAndSetupDomain (670ms)
-		LoadAssemblies (459ms)
+	RebuildCommonClasses (99ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (2555ms)
+	LoadAllAssembliesAndSetupDomain (502ms)
+		LoadAssemblies (365ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (655ms)
-			TypeCache.Refresh (650ms)
-				TypeCache.ScanAssembly (606ms)
+		AnalyzeDomain (486ms)
+			TypeCache.Refresh (483ms)
+				TypeCache.ScanAssembly (452ms)
 			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (2ms)
-	FinalizeReload (2602ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (3019ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2478ms)
+		SetupLoadedEditorAssemblies (2861ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (1390ms)
-			SetLoadedEditorAssemblies (13ms)
-			BeforeProcessingInitializeOnLoad (318ms)
-			ProcessInitializeOnLoadAttributes (550ms)
-			ProcessInitializeOnLoadMethodAttributes (207ms)
+			InitializePlatformSupportModulesInManaged (1599ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (234ms)
+			ProcessInitializeOnLoadAttributes (400ms)
+			ProcessInitializeOnLoadMethodAttributes (619ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -199,11 +199,11 @@ Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
 Symbol file LoadedFromMemory is not a mono symbol file
 Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  3.793 seconds
+- Loaded All Assemblies, in  3.944 seconds
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 8.06 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 6.84 ms, found 5 plugins.
 Native extension for LinuxStandalone target not found
 Native extension for AppleTV target not found
 Native extension for iOS target not found
@@ -222,147 +222,132 @@ Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInter
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.733 seconds
-Domain Reload Profiling: 7499ms
-	BeginReloadAssembly (699ms)
+- Finished resetting the current domain, in  3.043 seconds
+Domain Reload Profiling: 7085ms
+	BeginReloadAssembly (1877ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (25ms)
+		DisableScriptedObjects (16ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (98ms)
-	RebuildCommonClasses (163ms)
-	RebuildNativeTypeToScriptingClass (50ms)
-	initialDomainReloadingComplete (196ms)
-	LoadAllAssembliesAndSetupDomain (2657ms)
-		LoadAssemblies (1623ms)
+		CreateAndSetChildDomain (77ms)
+	RebuildCommonClasses (92ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (130ms)
+	LoadAllAssembliesAndSetupDomain (1914ms)
+		LoadAssemblies (1897ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (1440ms)
-			TypeCache.Refresh (1049ms)
-				TypeCache.ScanAssembly (971ms)
-			BuildScriptInfoCaches (326ms)
-			ResolveRequiredComponents (53ms)
-	FinalizeReload (3735ms)
+		AnalyzeDomain (913ms)
+			TypeCache.Refresh (657ms)
+				TypeCache.ScanAssembly (611ms)
+			BuildScriptInfoCaches (216ms)
+			ResolveRequiredComponents (30ms)
+	FinalizeReload (3044ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (3177ms)
+		SetupLoadedEditorAssemblies (2658ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (105ms)
-			SetLoadedEditorAssemblies (18ms)
-			BeforeProcessingInitializeOnLoad (760ms)
-			ProcessInitializeOnLoadAttributes (1539ms)
-			ProcessInitializeOnLoadMethodAttributes (707ms)
-			AfterProcessingInitializeOnLoad (48ms)
+			InitializePlatformSupportModulesInManaged (482ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (554ms)
+			ProcessInitializeOnLoadAttributes (1119ms)
+			ProcessInitializeOnLoadMethodAttributes (459ms)
+			AfterProcessingInitializeOnLoad (31ms)
 			EditorAssembliesLoaded (1ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (22ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
-Refreshing native plugins compatible for Editor in 7.51 ms, found 5 plugins.
-Preloading 1 native plugins for Editor in 0.19 ms.
+		AwakeInstancesAfterBackupRestoration (14ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 5.96 ms, found 5 plugins.
+Preloading 1 native plugins for Editor in 0.12 ms.
 Unloading 59 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 9004 unused Assets / (20.4 MB). Loaded Objects now: 9877.
-Memory consumption went from 211.7 MB to 191.3 MB.
-Total: 40.666900 ms (FindLiveObjects: 2.035000 ms CreateObjectMapping: 2.754100 ms MarkObjects: 22.812900 ms  DeleteObjects: 13.062300 ms)
+Unloading 9004 unused Assets / (20.5 MB). Loaded Objects now: 9877.
+Memory consumption went from 211.7 MB to 191.2 MB.
+Total: 31.310100 ms (FindLiveObjects: 1.428000 ms CreateObjectMapping: 2.109600 ms MarkObjects: 16.179800 ms  DeleteObjects: 11.588300 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 3057710.653395 seconds.
-  path: Assets/Scripts/ShopTabController.cs
-  artifactKey: Guid(083e695397f5b8b4ebd1845d7c393aba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/ShopTabController.cs using Guid(083e695397f5b8b4ebd1845d7c393aba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7d8976160ca2636b3b59e7377e781988') in 0.2791833 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 4902.393779 seconds.
-  path: Assets/Shop Items/Lodge.png
-  artifactKey: Guid(9ebbeb475380c1e438a5dd7fd9e3556c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Shop Items/Lodge.png using Guid(9ebbeb475380c1e438a5dd7fd9e3556c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
+  Time since last request: 3146006.847918 seconds.
+  path: Assets/Shop Items/2194.png
+  artifactKey: Guid(8a455f737597b3c4a8ac5b5b6e5a87dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shop Items/2194.png using Guid(8a455f737597b3c4a8ac5b5b6e5a87dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)[Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
- -> (artifact id: 'ba70b2999c597af6638d0a33ef4b5db0') in 1.3278514 seconds
+ -> (artifact id: 'e3d4d5863ce0445e8985c1df13e45ac9') in 1.1637032 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
-Received Prepare
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  9.748 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 8.29 ms, found 5 plugins.
-Native extension for LinuxStandalone target not found
-Native extension for AppleTV target not found
-Native extension for iOS target not found
-Native extension for Android target not found
-Native extension for UWP target not found
-Native extension for WindowsStandalone target not found
-Failed to load: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
-Native extension for VisionOS target not found
-Native extension for WebGL target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.987 seconds
-Domain Reload Profiling: 12735ms
-	BeginReloadAssembly (1463ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (64ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (1ms)
-		CreateAndSetChildDomain (239ms)
-	RebuildCommonClasses (323ms)
-	RebuildNativeTypeToScriptingClass (31ms)
-	initialDomainReloadingComplete (98ms)
-	LoadAllAssembliesAndSetupDomain (7831ms)
-		LoadAssemblies (6867ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (1655ms)
-			TypeCache.Refresh (17ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (1583ms)
-			ResolveRequiredComponents (38ms)
-	FinalizeReload (2989ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2294ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (101ms)
-			SetLoadedEditorAssemblies (16ms)
-			BeforeProcessingInitializeOnLoad (619ms)
-			ProcessInitializeOnLoadAttributes (1078ms)
-			ProcessInitializeOnLoadMethodAttributes (436ms)
-			AfterProcessingInitializeOnLoad (42ms)
-			EditorAssembliesLoaded (2ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (55ms)
-Refreshing native plugins compatible for Editor in 7.44 ms, found 5 plugins.
-Preloading 1 native plugins for Editor in 0.16 ms.
-Unloading 59 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 9002 unused Assets / (20.3 MB). Loaded Objects now: 9889.
-Memory consumption went from 211.1 MB to 190.9 MB.
-Total: 31.648700 ms (FindLiveObjects: 1.425600 ms CreateObjectMapping: 1.555900 ms MarkObjects: 18.147200 ms  DeleteObjects: 10.517200 ms)
+Received Import Request.
+  Time since last request: 76.294199 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2200.png
+  artifactKey: Guid(3418d027898a0744ab346eabbccbf5bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2200.png using Guid(3418d027898a0744ab346eabbccbf5bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1b0d863bb03a69b28e92d79389538ba') in 0.707566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
-Prepare: number of updated asset objects reloaded= 0
 ========================================================================
-Received Prepare
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 6.07 ms, found 5 plugins.
-Preloading 1 native plugins for Editor in 0.12 ms.
-Unloading 59 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 8983 unused Assets / (21.5 MB). Loaded Objects now: 9889.
-Memory consumption went from 211.3 MB to 189.8 MB.
-Total: 31.450200 ms (FindLiveObjects: 1.489600 ms CreateObjectMapping: 1.929400 ms MarkObjects: 16.531700 ms  DeleteObjects: 11.495200 ms)
+Received Import Request.
+  Time since last request: 0.130283 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2198.png
+  artifactKey: Guid(83c77255d4487ee49bd287744fb2ad35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2198.png using Guid(83c77255d4487ee49bd287744fb2ad35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fc99bbb2053b264fc79b7ee3b96d09dc') in 0.9247318 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
 
-Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 10.759967 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2214.png
+  artifactKey: Guid(b905fbbd4ec836643b3cb6d976a2b2fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2214.png using Guid(b905fbbd4ec836643b3cb6d976a2b2fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af9c913eaad1e214c8dbf140926b1335') in 0.0362402 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 28.326256 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2206.png
+  artifactKey: Guid(92f1f4321a3cfc44ea6fa9f74746588f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2206.png using Guid(92f1f4321a3cfc44ea6fa9f74746588f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'efe8366a7282e67723389aa526744ae5') in 0.0363596 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2208.png
+  artifactKey: Guid(8308f08f745c9ec4c8d84ec80a4f49bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2208.png using Guid(8308f08f745c9ec4c8d84ec80a4f49bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '37b79050d2d0d4aa60414ea721279754') in 1.0567081 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2210.png
+  artifactKey: Guid(9e73087cdee045346b0f9539c005c093) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2210.png using Guid(9e73087cdee045346b0f9539c005c093) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '44b10a92a1ed918aa9222f88fa4e4d7f') in 0.0370568 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2208.png
+  artifactKey: Guid(8308f08f745c9ec4c8d84ec80a4f49bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2208.png using Guid(8308f08f745c9ec4c8d84ec80a4f49bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '60f0c9403635a7327f307580a5ac6bb1') in 1.0192966 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.667927 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2226.png
+  artifactKey: Guid(fcf4ba2bb6b19c641b4aacf60c298a89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2226.png using Guid(fcf4ba2bb6b19c641b4aacf60c298a89) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c3c164aea4a9680fc394ca26c821da67') in 0.0317812 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.820410 seconds.
+  path: Assets/Shop Items/CustomerThoughtIcons/2224.png
+  artifactKey: Guid(6bc557abc1d55fc47861741404c707e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shop Items/CustomerThoughtIcons/2224.png using Guid(6bc557abc1d55fc47861741404c707e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd460c2f1154dd201414981c02bea71ec') in 0.0319659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

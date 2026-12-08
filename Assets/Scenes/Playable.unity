@@ -2270,8 +2270,8 @@ Transform:
   m_GameObject: {fileID: 165829390}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.077, y: 0.177, z: 0}
+  m_LocalScale: {x: 0.031677026, y: 0.0439087, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1486371494}
@@ -2323,17 +2323,17 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 3472271014051697214, guid: 5e361323285ab1c4fa03eedaa50af626, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 4.48, y: 3.73}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!1001 &177825324
 PrefabInstance:
@@ -4528,7 +4528,7 @@ SpriteRenderer:
   m_SmallMeshCulling: 1
   m_ForceMeshLod: -1
   m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
+  m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
@@ -20349,12 +20349,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1731910907595334013, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1731910907595334013, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
       propertyPath: m_CellSize.x
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1731910907595334013, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
       propertyPath: m_CellSize.y
       value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 2643748699823663772, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2643748699823663772, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
       propertyPath: m_TileColorArray.Array.size
@@ -23110,6 +23118,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2643748699823663772, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
       propertyPath: m_Tiles.Array.data[2290].second.m_TileSpriteIndex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492499027695706518, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
+      propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3492499027695706518, guid: 3318c3ecad4276944ad856c6fd5a27ea, type: 3}
