@@ -49,6 +49,12 @@ public class Facility : MonoBehaviour
     public static bool IsLodgingType(FacilityType t) => t == FacilityType.Room || t == FacilityType.Lodge;
     public bool IsLodging => IsLodgingType(type);
 
+    public int GetSortingOrder(int fallback = 0)
+    {
+        var sr = GetComponentInChildren<SpriteRenderer>(true);
+        return sr != null ? sr.sortingOrder : fallback;
+    }
+
     public bool TryEnter()
     {
         if (!HasSpace) return false;
