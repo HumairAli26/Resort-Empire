@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
+/// Likes-driven guest. Day visitors only use facilities; overnight guests also book a room.
+/// Sits on the customer prefab next to CustomerMovement.
 [RequireComponent(typeof(CustomerMovement))]
 public class GuestBrain : MonoBehaviour
 {
@@ -23,10 +25,11 @@ public class GuestBrain : MonoBehaviour
         public Sprite icon;
     }
 
-    public static event Action<int> OnGuestPaid;                          // EconomyManager subscribes
-    public static event Action<int, Vector3> OnGuestPaidAtPosition;       // Optional floating-text / VFX hook
+    public static event Action<int> OnGuestPaid;                    // EconomyManager subscribes
+    public static event Action<int, Vector3> OnGuestPaidAtPosition; // Optional floating-text / VFX hook
 
     [Header("Money")]
+    [Tooltip("Large starting cash so guests rarely fail price checks.")]
     public int defaultStartCash = 5000;
 
     [Header("Behaviour")]
@@ -41,18 +44,27 @@ public class GuestBrain : MonoBehaviour
     public Vector2 overnightStaySeconds = new(150f, 300f);
 
     [Header("Visual Bubbles & Popups")]
-    [Tooltip("Optional child SpriteRenderer above the guest for craving/checkout icons.")]
+    [Tooltip("Separate child SpriteRenderer above the guest for craving/checkout icons.")]
     public SpriteRenderer bubbleRenderer;
-    public Vector3 bubbleLocalOffset = new Vector3(0f, 0.85f, 0f);
+    public Vector3 bubbleLocalOffset = new(0f, 0.85f, 0f);
+    [Tooltip("Optional fallback sprite if a specific FacilityType has no icon assigned.")]
+    public Sprite defaultBubbleSprite;
     public Sprite checkoutBubbleSprite;
     public List<FacilityBubbleIcon> facilityIcons = new();
     [Tooltip("Optional floating text / popup prefab spawned when a guest pays.")]
     public GameObject paymentPopupPrefab;
 
+    [Header("Bubble Bobbing")]
+    public bool animateBubbleBob = true;
+    public float bubbleBobHeight = 0.04f;
+    public float bubbleBobSpeed = 3.5f;
+
     [Header("Isometric Sorting")]
     public bool useDynamicDepthOnRoad = true;
     public int depthPrecision = 100;
-    public int roadSortingOffset = 0;
+    [Tooltip("Minimum sortingOrder on the road so guests never render underneath ground/path tiles.")]
+    public int minRoadSortingOrder = 10;
+    public int roadSortingOffset = 10;
     public int usingOrderAboveFacility = 1;
 
     public bool debugLog = true;
@@ -62,7 +74,7 @@ public class GuestBrain : MonoBehaviour
     public bool isOvernight;
 
     CustomerMovement move;
-    SpriteRenderer visualSpriteRenderer;
+    SpriteRenderer bodySpriteRenderer;
     State state = State.Entering;
     Facility target, bookedRoom;
     Like targetLike;
@@ -81,6 +93,7 @@ public class GuestBrain : MonoBehaviour
         }
     }
 
+    /// Random liked facility types. Lodging (Room, Lodge) is never a "like".
     public static List<Like> RollLikes(List<FacilityType> available, int minLikes, int maxLikes, Vector2 strengthRange)
     {
         var pool = new List<FacilityType>(available);
@@ -101,12 +114,11 @@ public class GuestBrain : MonoBehaviour
         return result;
     }
 
+    /// `room` must already be reserved with room.TryEnter() by the spawner; null = day visitor.
     public void Init(Vector3 entry, Vector3 exit, int startCash, List<Like> guestLikes, Facility room, Transform receptionSpot = null)
     {
         move = GetComponent<CustomerMovement>();
-        visualSpriteRenderer = GetComponentInChildren<SpriteRenderer>(true);
-        if (bubbleRenderer != null)
-            bubbleRenderer.transform.localPosition = bubbleLocalOffset;
+        BindRenderers();
 
         entryPoint = entry;
         exitPoint = exit;
@@ -139,19 +151,58 @@ public class GuestBrain : MonoBehaviour
         move.WalkDirect(entryPoint, OnEnteredResort);
     }
 
+    void BindRenderers()
+    {
+        var anim = GetComponent<CustomerVisualAnimator>();
+        if (anim != null)
+        {
+            var animRenderer = anim.GetComponentInChildren<SpriteRenderer>(true);
+            if (animRenderer != null && animRenderer != bubbleRenderer)
+                bodySpriteRenderer = animRenderer;
+        }
+
+        if (bodySpriteRenderer == null)
+        {
+            foreach (var sr in GetComponentsInChildren<SpriteRenderer>(true))
+            {
+                if (sr != null && sr != bubbleRenderer)
+                {
+                    bodySpriteRenderer = sr;
+                    break;
+                }
+            }
+        }
+
+        if (bubbleRenderer != null)
+        {
+            if (bubbleRenderer == bodySpriteRenderer)
+            {
+                bubbleRenderer = null;
+                if (debugLog)
+                    Debug.LogWarning("[Guest] bubbleRenderer matched body SpriteRenderer; assign a separate child SpriteRenderer for the bubble.", this);
+            }
+            else
+            {
+                bubbleRenderer.transform.localPosition = bubbleLocalOffset;
+                bubbleRenderer.enabled = false;
+            }
+        }
+    }
+
     void OnEnteredResort()
     {
         if (!isOvernight || bookedRoom == null)
         {
             state = State.Idle;
-            SetBubble(null);
+            UpdateThoughtBubble();
             return;
         }
 
+        // Overnight guests first go to reception to get their room booking.
         if (hasReceptionPoint)
         {
             state = State.GoingToReception;
-            SetBubble(GetIconForType(FacilityType.Room));
+            UpdateThoughtBubble();
             if (move.WalkTo(receptionPoint, OnReachedReception))
                 return;
         }
@@ -163,6 +214,7 @@ public class GuestBrain : MonoBehaviour
     {
         state = State.CheckingIn;
         idleTimer = receptionWaitSeconds;
+        UpdateThoughtBubble();
     }
 
     void GoToBookedRoom()
@@ -171,27 +223,28 @@ public class GuestBrain : MonoBehaviour
         {
             isOvernight = false;
             state = State.Idle;
-            SetBubble(null);
+            UpdateThoughtBubble();
             return;
         }
 
         state = State.CheckingIn;
-        SetBubble(GetIconForType(FacilityType.Room));
+        UpdateThoughtBubble();
         if (!move.WalkTo(bookedRoom.UsePosition, OnCheckedIn))
         {
             bookedRoom.Leave();
             bookedRoom = null;
             isOvernight = false;
             state = State.Idle;
-            SetBubble(null);
+            UpdateThoughtBubble();
         }
     }
 
     void OnCheckedIn()
     {
+        // Room fee is charged upon leaving (checkout), not at check-in.
         state = State.Idle;
         idleTimer = 0.5f;
-        SetBubble(null);
+        UpdateThoughtBubble();
     }
 
     void Update()
@@ -221,25 +274,45 @@ public class GuestBrain : MonoBehaviour
 
         if (state == State.Idle) TickIdle(dt);
         else if (state == State.Using) TickUsing(dt);
+
+        UpdateThoughtBubble();
     }
 
     void LateUpdate()
     {
-        if (visualSpriteRenderer == null) return;
+        if (bodySpriteRenderer != null)
+        {
+            if (!bodySpriteRenderer.enabled)
+                bodySpriteRenderer.enabled = true;
 
-        if (state == State.Using && target != null)
-        {
-            int facilityOrder = target.GetSortingOrder(0);
-            visualSpriteRenderer.sortingOrder = facilityOrder + usingOrderAboveFacility;
-        }
-        else if (useDynamicDepthOnRoad)
-        {
-            visualSpriteRenderer.sortingOrder = Mathf.RoundToInt(-transform.position.y * depthPrecision) + roadSortingOffset;
+            if (state == State.Using && target != null)
+            {
+                int facilityOrder = target.GetSortingOrder(minRoadSortingOrder);
+                bodySpriteRenderer.sortingOrder = facilityOrder + usingOrderAboveFacility;
+            }
+            else if (useDynamicDepthOnRoad)
+            {
+                int depthOrder = Mathf.RoundToInt(-transform.position.y * depthPrecision) + roadSortingOffset;
+                bodySpriteRenderer.sortingOrder = Mathf.Max(minRoadSortingOrder, depthOrder);
+            }
         }
 
-        if (bubbleRenderer != null && bubbleRenderer.enabled)
+        if (bubbleRenderer != null)
         {
-            bubbleRenderer.sortingOrder = visualSpriteRenderer.sortingOrder + 5;
+            Vector3 bobOffset = Vector3.zero;
+            if (animateBubbleBob && bubbleRenderer.enabled)
+            {
+                float phase = (Time.time + (GetInstanceID() & 0xFF) * 0.13f) * bubbleBobSpeed;
+                bobOffset.y = Mathf.Sin(phase) * bubbleBobHeight;
+            }
+
+            bubbleRenderer.transform.localPosition = bubbleLocalOffset + bobOffset;
+
+            if (bubbleRenderer.enabled)
+            {
+                int baseOrder = bodySpriteRenderer != null ? bodySpriteRenderer.sortingOrder : minRoadSortingOrder;
+                bubbleRenderer.sortingOrder = baseOrder + 5;
+            }
         }
     }
 
@@ -263,15 +336,15 @@ public class GuestBrain : MonoBehaviour
                 target = f;
                 targetLike = l;
                 state = State.Navigating;
-                SetBubble(GetIconForType(l.type));
+                UpdateThoughtBubble();
                 return;
             }
             if (debugLog) Debug.LogWarning("[Guest] no walkable route to " + f.name, this);
             f.Leave();
         }
 
-        SetBubble(null);
         if (move.WalkToRandomTile(() => state = State.Idle)) state = State.Wandering;
+        UpdateThoughtBubble();
     }
 
     void OnArrivedAtFacility()
@@ -295,6 +368,7 @@ public class GuestBrain : MonoBehaviour
         targetLike.visits++;
         target.Leave(); target = null; targetLike = null;
         state = State.Idle; idleTimer = 0.5f;
+        UpdateThoughtBubble();
     }
 
     void StartLeaving()
@@ -309,16 +383,69 @@ public class GuestBrain : MonoBehaviour
             EmitPayment(roomPayment, transform.position + Vector3.up * 0.7f);
             bookedRoom.Leave();
             bookedRoom = null;
-            SetBubble(checkoutBubbleSprite);
+        }
+
+        state = State.Leaving;
+        UpdateThoughtBubble();
+
+        bool ok = move.WalkTo(entryPoint, () => move.WalkDirect(exitPoint, move.Finish));
+        if (!ok) move.WalkDirect(exitPoint, move.Finish);
+    }
+
+    void UpdateThoughtBubble()
+    {
+        if (state == State.Using || state == State.Entering)
+        {
+            SetBubble(null);
+            return;
+        }
+
+        if (state == State.Leaving)
+        {
+            SetBubble(checkoutBubbleSprite != null ? checkoutBubbleSprite : defaultBubbleSprite, "Checkout");
+            return;
+        }
+
+        if (state == State.GoingToReception || state == State.CheckingIn)
+        {
+            SetBubble(GetIconForType(FacilityType.Room), FacilityType.Room.ToString());
+            return;
+        }
+
+        if (state == State.Navigating && target != null)
+        {
+            SetBubble(GetIconForType(target.type), target.type.ToString());
+            return;
+        }
+
+        Like topLike = GetHighestCravingLike();
+        if (topLike != null && topLike.craving >= seekThreshold)
+        {
+            SetBubble(GetIconForType(topLike.type), topLike.type.ToString());
         }
         else
         {
             SetBubble(null);
         }
+    }
 
-        state = State.Leaving;
-        bool ok = move.WalkTo(entryPoint, () => move.WalkDirect(exitPoint, move.Finish));
-        if (!ok) move.WalkDirect(exitPoint, move.Finish);
+    Like GetHighestCravingLike()
+    {
+        Like best = null;
+        float bestScore = float.NegativeInfinity;
+
+        for (int i = 0; i < likes.Count; i++)
+        {
+            Like l = likes[i];
+            float score = l.craving * l.strength;
+            if (score > bestScore)
+            {
+                bestScore = score;
+                best = l;
+            }
+        }
+
+        return best;
     }
 
     void EmitPayment(int amount, Vector3 worldPos)
@@ -333,21 +460,29 @@ public class GuestBrain : MonoBehaviour
         }
     }
 
-    void SetBubble(Sprite sprite)
+    void SetBubble(Sprite sprite, string context = null)
     {
-        if (bubbleRenderer == null) return;
+        if (bodySpriteRenderer != null && !bodySpriteRenderer.enabled)
+            bodySpriteRenderer.enabled = true;
+
+        if (bubbleRenderer == null || bubbleRenderer == bodySpriteRenderer)
+            return;
+
         bubbleRenderer.sprite = sprite;
         bubbleRenderer.enabled = sprite != null;
+
+        if (debugLog && sprite == null && !string.IsNullOrEmpty(context))
+            Debug.Log($"[Guest] No bubble sprite configured for {context}.", this);
     }
 
     Sprite GetIconForType(FacilityType type)
     {
         for (int i = 0; i < facilityIcons.Count; i++)
         {
-            if (facilityIcons[i].type == type)
+            if (facilityIcons[i].type == type && facilityIcons[i].icon != null)
                 return facilityIcons[i].icon;
         }
-        return null;
+        return defaultBubbleSprite;
     }
 
     void OnDestroy()
