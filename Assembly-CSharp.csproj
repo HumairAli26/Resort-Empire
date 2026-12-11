@@ -100,7 +100,6 @@
     <Compile Include="Assets\Scripts\CustomerSpawner.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\CameraController.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
-    <Compile Include="Assets\Scripts\PlaceableItem1.cs" />
     <Compile Include="Assets\Scripts\BalanceDisplay.cs" />
     <Compile Include="Assets\Scripts\ExpStats.cs" />
     <Compile Include="Assets\Scripts\DayDisplay.cs" />

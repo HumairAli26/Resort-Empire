@@ -1,0 +1,1293 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-humai" at "2026-12-11T13:59:53.169078Z"
+Built from '6000.3/respin/6000.3.6f1-732c1ec89f18' branch; Version is '6000.3.6f1 (bbb010bdb8a3) revision 12300304'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 64863 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-11T13:59:53Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+D:/Game Dev/Resort Empire
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+63768
+-licensingIpc
+LicenseClient-humai
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/Game Dev/Resort Empire
+D:/Game Dev/Resort Empire
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [66084]  Target information:
+
+Player connection [66084]  * "[IP] 192.168.83.1 [Port] 0 [Flags] 2 [Guid] 2256303731 [EditorId] 2256303731 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [66084]  * "[IP] 192.168.19.1 [Port] 0 [Flags] 2 [Guid] 2256303731 [EditorId] 2256303731 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [66084]  * "[IP] 192.168.1.186 [Port] 0 [Flags] 2 [Guid] 2256303731 [EditorId] 2256303731 [Version] 1048832 [Id] WindowsEditor(7,Humair_Ali) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [66084] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [66084] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 744.24 ms, found 5 plugins.
+Preloading 1 native plugins for Editor in 5.19 ms.
+Initialize engine version: 6000.3.6f1 (bbb010bdb8a3)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Game Dev/Resort Empire/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon (TM) Graphics (ID=0x15e7)
+    Vendor:   ATI
+    VRAM:     48479 MB
+    Driver:   31.0.21914.18001
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56900
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              0f3087306c68413db88b804424c56c24
+  Correlation Id:          4c9dbf72071eacd76e50e07384683ef0
+  External correlation Id: 2045805224608377394
+  Machine Id:              Du9is2DkLR7bDe9JONnBjenM6dY=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-humai" (connect: 0.00s, validation: 0.01s, handshake: 8.76s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-humai-notifications" at "2026-12-11T14:00:01.9363701Z"
+[Licensing::Module] Licensing Background thread has ended after 8.77s
+[Licensing::Module] Licensing is initialized (took 2.56s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968372494550-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/VisionOSPlayer/UnityEditor.VisionOS.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/AppleTVSupport/UnityEditor.AppleTV.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 2.607906 seconds.
+- Loaded All Assemblies, in  5.392 seconds
+Native extension for LinuxStandalone target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for AppleTV target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 1955 ms
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.947 seconds
+Domain Reload Profiling: 9314ms
+	BeginReloadAssembly (486ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (120ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (2784ms)
+	LoadAllAssembliesAndSetupDomain (1940ms)
+		LoadAssemblies (478ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1917ms)
+			TypeCache.Refresh (1912ms)
+				TypeCache.ScanAssembly (1862ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (3948ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3725ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2699ms)
+			SetLoadedEditorAssemblies (13ms)
+			BeforeProcessingInitializeOnLoad (277ms)
+			ProcessInitializeOnLoadAttributes (507ms)
+			ProcessInitializeOnLoadMethodAttributes (228ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  3.453 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 5.26 ms, found 5 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.481 seconds
+Domain Reload Profiling: 6907ms
+	BeginReloadAssembly (665ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (21ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (125ms)
+	RebuildCommonClasses (124ms)
+	RebuildNativeTypeToScriptingClass (41ms)
+	initialDomainReloadingComplete (161ms)
+	LoadAllAssembliesAndSetupDomain (2433ms)
+		LoadAssemblies (1627ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1187ms)
+			TypeCache.Refresh (881ms)
+				TypeCache.ScanAssembly (815ms)
+			BuildScriptInfoCaches (251ms)
+			ResolveRequiredComponents (40ms)
+	FinalizeReload (3482ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2936ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (93ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (659ms)
+			ProcessInitializeOnLoadAttributes (1481ms)
+			ProcessInitializeOnLoadMethodAttributes (634ms)
+			AfterProcessingInitializeOnLoad (52ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (34ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 7.51 ms, found 5 plugins.
+Preloading 1 native plugins for Editor in 0.11 ms.
+Unloading 59 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9003 unused Assets / (21.1 MB). Loaded Objects now: 9876.
+Memory consumption went from 209.8 MB to 188.7 MB.
+Total: 38.239600 ms (FindLiveObjects: 2.283100 ms CreateObjectMapping: 2.599300 ms MarkObjects: 18.929400 ms  DeleteObjects: 14.424800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 3407896.812445 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366
+  artifactKey: Guid(60d35cf4ade67164eb0903284a04f07b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366 using Guid(60d35cf4ade67164eb0903284a04f07b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2452f15ef51e24d7da44c5d7f26ff78e') in 0.17031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/66.png
+  artifactKey: Guid(d862a4c15037ab447b305c729228e172) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/66.png using Guid(d862a4c15037ab447b305c729228e172) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bad4980c29da9dc3192a435c95dca0e9') in 0.3482991 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/106.png
+  artifactKey: Guid(f9f0a9d17d81a904f853d7fc3130babb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/106.png using Guid(f9f0a9d17d81a904f853d7fc3130babb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0fef9429cefd1f207c3f8780007a5465') in 0.0510846 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/10.png
+  artifactKey: Guid(2fc538e18fa47f641901ba0b28518025) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/10.png using Guid(2fc538e18fa47f641901ba0b28518025) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f2c6b97da5c59dbc93246dc85a4d7d8f') in 0.0365495 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/97.png
+  artifactKey: Guid(ddb8345499922dd4ea214f55aebc9634) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/97.png using Guid(ddb8345499922dd4ea214f55aebc9634) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9973d0ef4e5394c1f555c5595debbe97') in 0.0501878 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/71.png
+  artifactKey: Guid(b22d9eb354b9c4e43ad4a6fb95c2431d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/71.png using Guid(b22d9eb354b9c4e43ad4a6fb95c2431d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ed1429212f252f14bacce2107233dcb') in 0.036367 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/112.png
+  artifactKey: Guid(640a98024b3a6b54d9eafdbf21d5ce91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/112.png using Guid(640a98024b3a6b54d9eafdbf21d5ce91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '01e9293dc946e0145962265c37ca9d23') in 0.0534671 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/107.png
+  artifactKey: Guid(7d1d2dc1721970846a5015d6c903d976) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/107.png using Guid(7d1d2dc1721970846a5015d6c903d976) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8404e8bdd7e761d4cc48a4f241e50133') in 0.0338243 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/114.png
+  artifactKey: Guid(be503384e26f1234ba2179e45ea5fe3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/114.png using Guid(be503384e26f1234ba2179e45ea5fe3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '71c9b74b289a90a10377b3472e3aca8c') in 0.0523034 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/119.png
+  artifactKey: Guid(a5a7eaf48c8aafa4db25ebd1d5a1b9d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/119.png using Guid(a5a7eaf48c8aafa4db25ebd1d5a1b9d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cc08f3f28c2e35c033d88ba194776bbf') in 0.0485502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/135.png
+  artifactKey: Guid(3c5d60f12eb44fa489e8ef5e544ee273) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/135.png using Guid(3c5d60f12eb44fa489e8ef5e544ee273) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '740ed0251abe4c30ce77ceb48b54fc03') in 0.0567978 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/130.png
+  artifactKey: Guid(fefb647463855174e94897617de4dde3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/130.png using Guid(fefb647463855174e94897617de4dde3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e7d3607087882210866d20e5b0e75d81') in 0.0611574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/142.png
+  artifactKey: Guid(d4590875476ad0545bdac1ac3fdfe5f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/142.png using Guid(d4590875476ad0545bdac1ac3fdfe5f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6d0897573b530987ced49826861b1b53') in 0.0560846 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/39.png
+  artifactKey: Guid(feadb6c3d44075f40a209fb7b588507f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/39.png using Guid(feadb6c3d44075f40a209fb7b588507f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '17bb5fedf206152269275ca58c4294f3') in 0.0319118 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000302 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/67.png
+  artifactKey: Guid(9a954793389baac4ab6f4892c192187b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/67.png using Guid(9a954793389baac4ab6f4892c192187b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9148595c5d85aab26c18f0b44dda67a4') in 0.0515809 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/86.png
+  artifactKey: Guid(86c431a6159494843820e9fff4eb964f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/86.png using Guid(86c431a6159494843820e9fff4eb964f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6f1e6b2abebdf2b57bfcf394ec504d12') in 0.0381825 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/58.png
+  artifactKey: Guid(770fa5157ac68f74395e09699f0c08cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/58.png using Guid(770fa5157ac68f74395e09699f0c08cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c6729c38584be3cc3c9b7d7f63b112dc') in 0.0347575 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/137.png
+  artifactKey: Guid(250ac604a74ce2e4fa1e4b57eaac1a99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/137.png using Guid(250ac604a74ce2e4fa1e4b57eaac1a99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2383c7c2da5a89601090463e84f9c43a') in 0.0537116 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/173.png
+  artifactKey: Guid(a87f8ae6bf85f8e40ba3156f4d42d941) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/173.png using Guid(a87f8ae6bf85f8e40ba3156f4d42d941) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a0ac2216eb55715e3b187922814f573f') in 0.0500577 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/112.png
+  artifactKey: Guid(509f22270382d5c439c178e005f54e90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/112.png using Guid(509f22270382d5c439c178e005f54e90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f0f13d72c15b0dbb8bc62ef9067f0501') in 0.0350725 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/36.png
+  artifactKey: Guid(7a8dc496f23d7bd4ea20a9ebf2ec4933) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/36.png using Guid(7a8dc496f23d7bd4ea20a9ebf2ec4933) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd35420deb1b4beae2d4cb4372fda7ed') in 0.0351808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/86.png
+  artifactKey: Guid(fec49f0489eac554a8ef9d57a0ca221e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/86.png using Guid(fec49f0489eac554a8ef9d57a0ca221e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '369fefed6566ebc2f643b8c9fd2d0ac5') in 0.0646228 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/120.png
+  artifactKey: Guid(52d3d41848218b44f8a4e3dde4ae07f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/120.png using Guid(52d3d41848218b44f8a4e3dde4ae07f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5276046614b815e03a1f68337b7e954f') in 0.0385238 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/46.png
+  artifactKey: Guid(5f12c778c8ea60c4ea2056fe2d55dc07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/46.png using Guid(5f12c778c8ea60c4ea2056fe2d55dc07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1e154d60968d87b462670a10f66dd1a5') in 0.0390508 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/163.png
+  artifactKey: Guid(1d1a64a121b6ae7409d573eed215a095) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/163.png using Guid(1d1a64a121b6ae7409d573eed215a095) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '33a00730e982c5bb38b2f7857212467f') in 0.0532656 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/149.png
+  artifactKey: Guid(dd1d89e72e43da84187b357267617a74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/149.png using Guid(dd1d89e72e43da84187b357267617a74) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fef2008e5d8f661f312b8730b4a357eb') in 0.0586292 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/83.png
+  artifactKey: Guid(79d0d6e87ce1b0a4aa572aed679d7ebd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/83.png using Guid(79d0d6e87ce1b0a4aa572aed679d7ebd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c6e10bd826584a2798c90bcef5287d81') in 0.03302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/82.png
+  artifactKey: Guid(3aa075f75766e5843a77905e0f7c6a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/82.png using Guid(3aa075f75766e5843a77905e0f7c6a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a418f20f1f7ec1c2250a609224f7d56a') in 0.0540448 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/85.png
+  artifactKey: Guid(eb44edc38717fe4428e3de0fa4a14acb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/85.png using Guid(eb44edc38717fe4428e3de0fa4a14acb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8596e0de1d3b21bab4e9964179f0693d') in 0.0347511 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/155.png
+  artifactKey: Guid(c920e8e87260e794fb4b5382a9c14552) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/155.png using Guid(c920e8e87260e794fb4b5382a9c14552) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1e5bee9f220cb455cbe8e20e3e19e2cf') in 0.0676963 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/121.png
+  artifactKey: Guid(a2d2ed69f85842b4fa59c333dd9dbd52) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/121.png using Guid(a2d2ed69f85842b4fa59c333dd9dbd52) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'accb7b884ac52de97e25b5afc8de1a4a') in 0.0557487 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/29.png
+  artifactKey: Guid(67f31eb821371634eabdd5c2e87b3028) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/29.png using Guid(67f31eb821371634eabdd5c2e87b3028) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a6e80f602564e9c8a940460809826a4b') in 0.0423061 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/28.png
+  artifactKey: Guid(fcebc489a98d27648a4bd0d980fa4694) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/28.png using Guid(fcebc489a98d27648a4bd0d980fa4694) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4ad1c4f3804bed7d9be24ff3a9220028') in 0.0359491 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/158.png
+  artifactKey: Guid(f20f02c9c243d8440898dbf5af399bb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/158.png using Guid(f20f02c9c243d8440898dbf5af399bb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd0c7368f7c8051cef48b20df54d8c780') in 0.0559574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/172.png
+  artifactKey: Guid(2dcb6f132c13fdf40b063e4f48114fec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/172.png using Guid(2dcb6f132c13fdf40b063e4f48114fec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3ed3f81f8a0e1aae78816d499d568360') in 0.0482528 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/18.png
+  artifactKey: Guid(8fd13ac52f96bc04e82bf7bac524dd61) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/18.png using Guid(8fd13ac52f96bc04e82bf7bac524dd61) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5e8f0180cdbe2d08dd53931553a54617') in 0.0345656 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/24.png
+  artifactKey: Guid(d3df5a6a16416a54bb942fffd13c8477) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/24.png using Guid(d3df5a6a16416a54bb942fffd13c8477) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ebc43c405b095167b80aabda22e017ef') in 0.0423972 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/91.png
+  artifactKey: Guid(0de0731aed1afe6499df7a7ed925c413) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/91.png using Guid(0de0731aed1afe6499df7a7ed925c413) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7af59a368c9715a552702504e08217bc') in 0.0506688 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/85.png
+  artifactKey: Guid(7d72926a4c04e874dbf4ddb5c31516f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/85.png using Guid(7d72926a4c04e874dbf4ddb5c31516f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '81d0279561b6e79cfdffdca6be2aefc7') in 0.0513957 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/164.png
+  artifactKey: Guid(fdd513fab3f6a0f449a30af7ece3a2b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/164.png using Guid(fdd513fab3f6a0f449a30af7ece3a2b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '50c8cdd9f1e205192584234b21a6d7be') in 0.0500976 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/88.png
+  artifactKey: Guid(3821040b43c548e498d5368253093e79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/88.png using Guid(3821040b43c548e498d5368253093e79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '673340b16a288e64876f579deeca5d32') in 0.0323368 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/36.png
+  artifactKey: Guid(afaea2fa6a820cc43909e894245ad556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/36.png using Guid(afaea2fa6a820cc43909e894245ad556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5003210ca6286ae421924a7692ed3945') in 0.03895 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/99.png
+  artifactKey: Guid(8e004cd861be9bd4092f9eee623f1cad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/99.png using Guid(8e004cd861be9bd4092f9eee623f1cad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '434a61f5b71b24ff82259e2342ef0902') in 0.0607193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/80.png
+  artifactKey: Guid(cdfa49eb1d5858644b6cf72e572de6c0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/80.png using Guid(cdfa49eb1d5858644b6cf72e572de6c0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '630943c4a6e0ebefd4b2c24b357d31f1') in 0.0368674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/8.png
+  artifactKey: Guid(1b7b2efb0884c2e48948fed24b1906de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/8.png using Guid(1b7b2efb0884c2e48948fed24b1906de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3f211e36c58bb3c97ec43ce4dadfc8da') in 0.0367842 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/168.png
+  artifactKey: Guid(f8da71dbd405142479d114a56fdf22ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/168.png using Guid(f8da71dbd405142479d114a56fdf22ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '18c91be036f8b2ca78c86087253dcedf') in 0.0519105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/13.png
+  artifactKey: Guid(175f3b1ca7ef2d94fa1ad5f62a5ba18a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/13.png using Guid(175f3b1ca7ef2d94fa1ad5f62a5ba18a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ad1dab440da121ec04c7b1cbcccf4188') in 0.0362706 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/101.png
+  artifactKey: Guid(bbe8434cf4d14a74686df9b43a556247) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/101.png using Guid(bbe8434cf4d14a74686df9b43a556247) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '15c936ca003d6be6e99e1851706624dc') in 0.0402129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/105.png
+  artifactKey: Guid(9958295c80d31f74fa469baa8707d8b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/105.png using Guid(9958295c80d31f74fa469baa8707d8b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '00dcfb136828f9ce51ca02126130270e') in 0.0556711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/74.png
+  artifactKey: Guid(c94e13a5791aadd4db8c1165d1f5ba83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/74.png using Guid(c94e13a5791aadd4db8c1165d1f5ba83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0646246bb16574703ea3317ff94911c4') in 0.0406818 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/154.png
+  artifactKey: Guid(f2976c8cd1edb434fa641acafaabe107) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/154.png using Guid(f2976c8cd1edb434fa641acafaabe107) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ffb31a141f454f23fe615c2953c8da1b') in 0.0537556 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/28.png
+  artifactKey: Guid(6b3852dccfbafbe43b1c23df8fd7b1c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/28.png using Guid(6b3852dccfbafbe43b1c23df8fd7b1c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8a56809faa74b180dc403e0643bcb146') in 0.0350771 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/14.png
+  artifactKey: Guid(6c6e15f434e8d764db50ba7593dd2b4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/14.png using Guid(6c6e15f434e8d764db50ba7593dd2b4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'abe7d5083d7e213ed2d2258600f89dec') in 0.0454309 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/17.png
+  artifactKey: Guid(d324d13d46e2b384d8495fd00198683a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/17.png using Guid(d324d13d46e2b384d8495fd00198683a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'de542b2568a65179da37fb8da758a034') in 0.0326113 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/89.png
+  artifactKey: Guid(01535f5daf170204ab4f05a46c8a33dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/89.png using Guid(01535f5daf170204ab4f05a46c8a33dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0f5b7b373f488b22ca62b0f54fff15c7') in 0.0543906 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/169.png
+  artifactKey: Guid(5d3b97fb0f82f6e4cb668b48ca1ab6f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/169.png using Guid(5d3b97fb0f82f6e4cb668b48ca1ab6f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f1db12349ff0ec78ca95ef985f0c3ced') in 0.0520303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/149.png
+  artifactKey: Guid(81447c87868dca14c89cd3bfb13b547c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/149.png using Guid(81447c87868dca14c89cd3bfb13b547c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f5839091ab7f11438063fc90120e1c9c') in 0.0538609 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/25.png
+  artifactKey: Guid(58fb5bfddc238e04fa4592a31be35c68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/25.png using Guid(58fb5bfddc238e04fa4592a31be35c68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cad046d7f709d0bb492dd985ba70175c') in 0.0329254 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/100.png
+  artifactKey: Guid(ac7ca1e2780370f4694f132a5ab26003) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/100.png using Guid(ac7ca1e2780370f4694f132a5ab26003) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7419e8200c6e833e73cf1c7499e7ee68') in 0.0431539 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/65.png
+  artifactKey: Guid(ecc580a48aab9834b92e7bf149261c85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/65.png using Guid(ecc580a48aab9834b92e7bf149261c85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ce196ee300e63212682e14536df3bed9') in 0.0418271 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/89.png
+  artifactKey: Guid(7fe9edc88e6ea6a45b595ed0ad3f61f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/89.png using Guid(7fe9edc88e6ea6a45b595ed0ad3f61f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5b7564044c4a5c44f7c9dc57be89993a') in 0.0364606 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/70.png
+  artifactKey: Guid(145eb67e7ed47614d907d13c8e704709) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/70.png using Guid(145eb67e7ed47614d907d13c8e704709) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd3d7383e203fba5ceca81797073c5472') in 0.0325039 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/5.png
+  artifactKey: Guid(412513398653f9e42bb5e503ed629e61) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/5.png using Guid(412513398653f9e42bb5e503ed629e61) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '09de297d078731189d8cabcce2220fb7') in 0.067817 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/6.png
+  artifactKey: Guid(eb17dd68f659c2c4fb16ecad73d2b44a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/6.png using Guid(eb17dd68f659c2c4fb16ecad73d2b44a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f60a0fc91fc92ff35fc91e549994f26') in 0.0366959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/164.png
+  artifactKey: Guid(347779ee23b951a47b2f893572200341) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/164.png using Guid(347779ee23b951a47b2f893572200341) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7936ae3efe50639267830b9ab3ef81c4') in 0.0541018 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/33.png
+  artifactKey: Guid(4a9a9c613f25a3847b6cc2ebb743846f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/33.png using Guid(4a9a9c613f25a3847b6cc2ebb743846f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '597eec791b4c04d58eaf2ef117b06a7e') in 0.0440153 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/111.png
+  artifactKey: Guid(ff7017f70b5cc3c46b35084975aad173) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/111.png using Guid(ff7017f70b5cc3c46b35084975aad173) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fc2cb2ed9917ab63bd8308844e3f83f9') in 0.0375286 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/25.png
+  artifactKey: Guid(f6051f4fc46a2fe448d7a987e0f39646) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/25.png using Guid(f6051f4fc46a2fe448d7a987e0f39646) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'be263483b7607365eba9c77760689feb') in 0.0349058 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/153.png
+  artifactKey: Guid(ae37014f8e2a9214bb847c26f281dfe4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/153.png using Guid(ae37014f8e2a9214bb847c26f281dfe4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e1a78660690aa2ca02a16b29c4a3aa44') in 0.0529202 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/128.png
+  artifactKey: Guid(0d33ca6fd0b7106439af77ae3dbaa492) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/128.png using Guid(0d33ca6fd0b7106439af77ae3dbaa492) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fb4919d7a78d29d6290d906fcd17a7f4') in 0.0602373 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/177.png
+  artifactKey: Guid(68c521fff5dc749449e375e229c64369) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/177.png using Guid(68c521fff5dc749449e375e229c64369) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7cf8cdd2ce1537eb38ca4b3e0b1b1c29') in 0.0543594 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001451 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/174.png
+  artifactKey: Guid(52146f9a27c94c148bce655ff1418de8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/174.png using Guid(52146f9a27c94c148bce655ff1418de8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7412aa4709d91984d26a4738c91a81b4') in 0.0615898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/55.png
+  artifactKey: Guid(2abb5b91967fb0744b89bcb91e110b31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/55.png using Guid(2abb5b91967fb0744b89bcb91e110b31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21fd53cb28ed81165e23fcdc471e6315') in 0.0386651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/90.png
+  artifactKey: Guid(2574842fbf50da94cbf2114da376ec27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/90.png using Guid(2574842fbf50da94cbf2114da376ec27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2dbb2aa8265fd04ca01005ff23bad0a2') in 0.0506581 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/74.png
+  artifactKey: Guid(3ed000037986f1745a39aa83a0c50a91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/74.png using Guid(3ed000037986f1745a39aa83a0c50a91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b4840c273a28f993b2f5ef6b40bf41d5') in 0.0611117 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/30.png
+  artifactKey: Guid(8121c935e138c3d47be9b07f2d1d29ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/30.png using Guid(8121c935e138c3d47be9b07f2d1d29ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'edfc16c0b07b9e6f60f4b0e30fb9ea5d') in 0.0417348 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/9.png
+  artifactKey: Guid(8ae2c22fa860c5447a095639e6833424) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/9.png using Guid(8ae2c22fa860c5447a095639e6833424) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1ac3d8b0b2d17c093e695da275ac352f') in 0.0382536 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/160.png
+  artifactKey: Guid(1eebf36d8c558194d82063627173e467) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/160.png using Guid(1eebf36d8c558194d82063627173e467) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7e51f15798b6843b70e0c2efe1bf6b8') in 0.0532907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/136.png
+  artifactKey: Guid(5bfc121f11a84d24bb37b2b35c8379d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/136.png using Guid(5bfc121f11a84d24bb37b2b35c8379d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5459396e970f7515043f227505fc75f2') in 0.0541931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/56.png
+  artifactKey: Guid(62a3b3cec968e824a9c425aab79d38b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/56.png using Guid(62a3b3cec968e824a9c425aab79d38b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '80feb743de762d14d31f6f179aeae445') in 0.0573005 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/90.png
+  artifactKey: Guid(33b1a9fecc4a3d94fa055a3b1feaa730) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/90.png using Guid(33b1a9fecc4a3d94fa055a3b1feaa730) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '22ecf93ae605b83a1c87a701e7641086') in 0.0371972 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/97.png
+  artifactKey: Guid(0bd67834e89686f47847bc692c827fc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/97.png using Guid(0bd67834e89686f47847bc692c827fc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd8ef78ba41a3f30df9dfefc62018012d') in 0.0403847 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/93.png
+  artifactKey: Guid(99e46a76ff091d042a95297e382b3f0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/93.png using Guid(99e46a76ff091d042a95297e382b3f0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '91f31b3ae2a05182cc3a56f6cf3555b7') in 0.0466078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/125.png
+  artifactKey: Guid(d7c6ee57cea5a8a428c5fde46fb6baef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/125.png using Guid(d7c6ee57cea5a8a428c5fde46fb6baef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7a9783787ca66f790c141ad1467938e8') in 0.0532246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/46.png
+  artifactKey: Guid(dde1cf3210a8a904088be40607f20b5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/46.png using Guid(dde1cf3210a8a904088be40607f20b5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '83c88d7be15c4532eb7511f1d4c977ed') in 0.0552269 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/127.png
+  artifactKey: Guid(8462714d66f88144183e6357b0704a13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/127.png using Guid(8462714d66f88144183e6357b0704a13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9e4c62ce3dab82dd211b177049501acd') in 0.0621234 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/128.png
+  artifactKey: Guid(e786addd3b87f8f488b96dcd4df90e32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/128.png using Guid(e786addd3b87f8f488b96dcd4df90e32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9447fcbcac55be126ddaa50e0fce3a65') in 0.0624051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/150.png
+  artifactKey: Guid(bfddb014b2fa4254e861cef3e160cf09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/150.png using Guid(bfddb014b2fa4254e861cef3e160cf09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b27b13646e8b818ff67c0cd61a4c547f') in 0.0527933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/148.png
+  artifactKey: Guid(6b1bd321f7165c046aacf6f400e9e8be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/148.png using Guid(6b1bd321f7165c046aacf6f400e9e8be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8c5deadee0eb3f50b8726c7bcb2837a9') in 0.0499819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/105.png
+  artifactKey: Guid(cb35ead53c5cd1d428c8dbb2fea5941b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/105.png using Guid(cb35ead53c5cd1d428c8dbb2fea5941b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8a3b537a92bb11f1f1c8792770877a26') in 0.0384529 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366/26.png
+  artifactKey: Guid(2ee4e9d52046c5b4ab3cf0fc6f478e28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366/26.png using Guid(2ee4e9d52046c5b4ab3cf0fc6f478e28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b22eadf3f8e9e4079d2024d3c68a3198') in 0.037156 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/63.png
+  artifactKey: Guid(1d431b27827d00c43836ab9ed13a9111) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/63.png using Guid(1d431b27827d00c43836ab9ed13a9111) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '78acdb3e8275f00150e236e0b0c48471') in 0.0451029 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/150.png
+  artifactKey: Guid(aee94f81e75ab6847a9ee871bfd630e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/150.png using Guid(aee94f81e75ab6847a9ee871bfd630e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b01434adbd4146053e33a43c3d05aa28') in 0.0489188 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.381608 seconds.
+  path: Assets/Prefabs/Customers/Lucy/Lucy.prefab
+  artifactKey: Guid(3ea4e4f48b1ef2f498ba1dcbdaa1b9bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/Lucy.prefab using Guid(3ea4e4f48b1ef2f498ba1dcbdaa1b9bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '225b62967b2a3c27754ed33c02229ee0') in 1.3398595 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 72
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.913079 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_366
+  artifactKey: Guid(60d35cf4ade67164eb0903284a04f07b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_366 using Guid(60d35cf4ade67164eb0903284a04f07b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f8f95cb7fbc4d05e88721848d7a2eb79') in 0.0013295 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 36.041890 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/128.png
+  artifactKey: Guid(0d33ca6fd0b7106439af77ae3dbaa492) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/128.png using Guid(0d33ca6fd0b7106439af77ae3dbaa492) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd600cec1c703636e096839ae7ddd2bc2') in 0.1186182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.083281 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/134.png
+  artifactKey: Guid(ef604afac3b100a478952cfcea335677) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/134.png using Guid(ef604afac3b100a478952cfcea335677) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9aa8956c53d207bf64305f813572696c') in 0.074927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/154.png
+  artifactKey: Guid(518b37e151d154e409a11b5e79102c14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/154.png using Guid(518b37e151d154e409a11b5e79102c14) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87fd50e9a630e19bd19d11aa3fb82d4b') in 0.0455092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000170 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/155.png
+  artifactKey: Guid(c920e8e87260e794fb4b5382a9c14552) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/155.png using Guid(c920e8e87260e794fb4b5382a9c14552) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '50bcac12b90c8e6b32e830f2c6e45707') in 0.0546734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/138.png
+  artifactKey: Guid(5050897b442fe134d8c9171bc6ee66e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/138.png using Guid(5050897b442fe134d8c9171bc6ee66e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5248e5f65c8fabd4ab3f65170d7ec35f') in 0.0461679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/152.png
+  artifactKey: Guid(57c8ff4e9d73a6c43af995e512971dfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/152.png using Guid(57c8ff4e9d73a6c43af995e512971dfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cacfd57a46f11e978e8f08634f20f782') in 0.0479817 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000123 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/146.png
+  artifactKey: Guid(a64befdf095ae0c4a96d44331b93bb4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/146.png using Guid(a64befdf095ae0c4a96d44331b93bb4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b21dbf2238ff8fb8f0dea8a99f8b89ea') in 0.0443649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/149.png
+  artifactKey: Guid(dd1d89e72e43da84187b357267617a74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/149.png using Guid(dd1d89e72e43da84187b357267617a74) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '821c032c60795daf8ae9a33e3cd68854') in 0.0508813 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000248 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/145.png
+  artifactKey: Guid(71297177a46b6f54d87a11474b5cf1f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/145.png using Guid(71297177a46b6f54d87a11474b5cf1f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea5607358bbb167e0026cea3fb4cc7ee') in 0.0579971 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/143.png
+  artifactKey: Guid(f032f188bc1a29d47865de43983cdc2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/143.png using Guid(f032f188bc1a29d47865de43983cdc2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9630595794a6657586a91a725799e882') in 0.0458897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000217 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/140.png
+  artifactKey: Guid(82a3cae2729c3344cb20deac67ef5fa8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/140.png using Guid(82a3cae2729c3344cb20deac67ef5fa8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4794ea836a1238c69fe497345d1fdce1') in 0.0470986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/131.png
+  artifactKey: Guid(cb7bd2b35542e544ba91b4ee8754c165) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/131.png using Guid(cb7bd2b35542e544ba91b4ee8754c165) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ad64a5e34585d260865cf6802e9c6b0b') in 0.0614993 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/151.png
+  artifactKey: Guid(96edfc075b7d31e4cb56bd05a1b26c39) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/151.png using Guid(96edfc075b7d31e4cb56bd05a1b26c39) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '741765644841e0579b23418f1b1993cf') in 0.0509774 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000374 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/141.png
+  artifactKey: Guid(f9a884fc01746de43827e1cbc334f52b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/141.png using Guid(f9a884fc01746de43827e1cbc334f52b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '46ef6fee1082d2f9f315002f8765e9b5') in 0.0552248 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.999046 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/156.png
+  artifactKey: Guid(019be590b6d2f744db761ad66363a708) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/156.png using Guid(019be590b6d2f744db761ad66363a708) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ed6b10494b04390531426c167f529a4') in 0.0415299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/159.png
+  artifactKey: Guid(c1e7b2c994e8b8f4fa2cc803a5707441) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/159.png using Guid(c1e7b2c994e8b8f4fa2cc803a5707441) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bbefec257f60e76c64b338db4f8852da') in 0.0367885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/169.png
+  artifactKey: Guid(5d3b97fb0f82f6e4cb668b48ca1ab6f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/169.png using Guid(5d3b97fb0f82f6e4cb668b48ca1ab6f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a38c1f25762c9bda4c221890207776c4') in 0.0452703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/167.png
+  artifactKey: Guid(e0c86a82ae986a740ae60c3e613d7fed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/167.png using Guid(e0c86a82ae986a740ae60c3e613d7fed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e783b8c088e09c41742ad39ca16edfc4') in 0.0389662 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/158.png
+  artifactKey: Guid(36c47beef78e64141a8e2117c89685c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/158.png using Guid(36c47beef78e64141a8e2117c89685c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'acd98c0d93a4c379e1bf0d78a0edd7b0') in 0.0403063 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/181.png
+  artifactKey: Guid(3325d4ca6f7b928499d85c69b16a569e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/181.png using Guid(3325d4ca6f7b928499d85c69b16a569e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8380604377cc3cee02a9c24fcb31ab74') in 0.0451849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000667 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/172.png
+  artifactKey: Guid(9fafa49e8574bc145a022c119b5cb131) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/172.png using Guid(9fafa49e8574bc145a022c119b5cb131) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1e9f38b8eb8a4a283548399dd9882c22') in 0.0454167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/173.png
+  artifactKey: Guid(273304a0608ffb140a198280e1181170) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/173.png using Guid(273304a0608ffb140a198280e1181170) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2ae7efe4011967da3e9f78bd9474f625') in 0.0422016 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/180.png
+  artifactKey: Guid(62e962a1edd38a749956426ad42c1ec1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/180.png using Guid(62e962a1edd38a749956426ad42c1ec1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2324ab3ba652f107196d07b2b078bc1b') in 0.0392964 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/168.png
+  artifactKey: Guid(f8da71dbd405142479d114a56fdf22ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/168.png using Guid(f8da71dbd405142479d114a56fdf22ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '29ab62bebff7ac87b06c735079b87103') in 0.0355923 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/171.png
+  artifactKey: Guid(a7cd8a1e9b687f649a76c6379ba8fa47) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/171.png using Guid(a7cd8a1e9b687f649a76c6379ba8fa47) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ede362e8c7b6a0ed036751f9b0ae6f9a') in 0.0410369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/174.png
+  artifactKey: Guid(52146f9a27c94c148bce655ff1418de8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/174.png using Guid(52146f9a27c94c148bce655ff1418de8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '24d438c3816c1dad126607c8a5855f9b') in 0.0421639 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000081 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/175.png
+  artifactKey: Guid(41493cc240c0b384fb30f63074ee0433) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/175.png using Guid(41493cc240c0b384fb30f63074ee0433) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '83ee227860abf6702f30c095495fe1b7') in 0.0492142 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/161.png
+  artifactKey: Guid(e6966fc5cb66e164082b462f97e32a55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/161.png using Guid(e6966fc5cb66e164082b462f97e32a55) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '80cb69368931f00427595f1dc3b28f3d') in 0.0386796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.108014 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_401/184.png
+  artifactKey: Guid(4e0d8295abb853a41a600b65bbf8030f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_401/184.png using Guid(4e0d8295abb853a41a600b65bbf8030f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cbf03a3c54993b70a459a2ea008ee155') in 0.0508887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.744458 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_140/1.png
+  artifactKey: Guid(0f8b1971c9918414982826eb2d07b6f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_140/1.png using Guid(0f8b1971c9918414982826eb2d07b6f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '203f18f6923a0ba844f74779bb2f6244') in 0.0424208 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_140/11.png
+  artifactKey: Guid(5bf1958b1fd01184da2613ad65e7f0d9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_140/11.png using Guid(5bf1958b1fd01184da2613ad65e7f0d9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '118d35f41f44dd1c27a8867d239424e8') in 0.0442856 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_140/6.png
+  artifactKey: Guid(db87cf954912b4146a35a5731188b729) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_140/6.png using Guid(db87cf954912b4146a35a5731188b729) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f83787b1cca40091ddf39b21bbc97c9') in 0.0400794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000081 seconds.
+  path: Assets/Prefabs/Customers/Lucy/DefineSprite_140/4.png
+  artifactKey: Guid(88856843fb3aad449aacc0cba9cb30b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Customers/Lucy/DefineSprite_140/4.png using Guid(88856843fb3aad449aacc0cba9cb30b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0dbe058176149df0dacd994eec04e057') in 0.0391686 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
