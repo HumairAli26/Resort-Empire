@@ -402,31 +402,45 @@ public class GuestBrain : MonoBehaviour
 
         if (state == State.Leaving)
         {
-            SetBubble(checkoutBubbleSprite != null ? checkoutBubbleSprite : defaultBubbleSprite, "Checkout");
+            Sprite leaveIcon = checkoutBubbleSprite != null ? checkoutBubbleSprite : defaultBubbleSprite;
+            SetBubble(leaveIcon, "Checkout");
             return;
         }
 
         if (state == State.GoingToReception || state == State.CheckingIn)
         {
-            SetBubble(GetIconForType(FacilityType.Room), FacilityType.Room.ToString());
+            Sprite roomIcon = GetIconForType(FacilityType.Room);
+            SetBubble(roomIcon != null ? roomIcon : defaultBubbleSprite, FacilityType.Room.ToString());
             return;
         }
 
         if (state == State.Navigating && target != null)
         {
-            SetBubble(GetIconForType(target.type), target.type.ToString());
+            Sprite targetIcon = GetIconForType(target.type);
+            SetBubble(targetIcon != null ? targetIcon : defaultBubbleSprite, target.type.ToString());
             return;
         }
 
         Like topLike = GetHighestCravingLike();
         if (topLike != null && topLike.craving >= seekThreshold)
         {
-            SetBubble(GetIconForType(topLike.type), topLike.type.ToString());
+            Sprite likeIcon = GetIconForType(topLike.type);
+            SetBubble(likeIcon != null ? likeIcon : defaultBubbleSprite, topLike.type.ToString());
         }
         else
         {
             SetBubble(null);
         }
+    }
+
+    Sprite GetIconForType(FacilityType type)
+    {
+        for (int i = 0; i < facilityIcons.Count; i++)
+        {
+            if (facilityIcons[i].type == type && facilityIcons[i].icon != null)
+                return facilityIcons[i].icon;
+        }
+        return defaultBubbleSprite;
     }
 
     Like GetHighestCravingLike()
@@ -475,7 +489,7 @@ public class GuestBrain : MonoBehaviour
             Debug.Log($"[Guest] No bubble sprite configured for {context}.", this);
     }
 
-    Sprite GetIconForType(FacilityType type)
+    /*Sprite GetIconForType(FacilityType type)
     {
         for (int i = 0; i < facilityIcons.Count; i++)
         {
@@ -483,7 +497,7 @@ public class GuestBrain : MonoBehaviour
                 return facilityIcons[i].icon;
         }
         return defaultBubbleSprite;
-    }
+    }*/
 
     void OnDestroy()
     {

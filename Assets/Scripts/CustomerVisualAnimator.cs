@@ -12,20 +12,17 @@ public class CustomerVisualAnimator : MonoBehaviour
     public Sprite defaultSprite;
     public Sprite sideFacingSprite;
 
-    [Tooltip("Screen-horizontal movement must exceed (screen-vertical * ratio) to use sideFacingSprite.")]
-    public float horizontalDirectionRatio = 1.75f;
+    [Tooltip("Screen-horizontal movement must exceed this fraction of vertical movement to switch to side sprite.")]
+    public float horizontalDirectionRatio = 1.5f;
 
-    [Tooltip("Prevents rapid flickering between defaultSprite and sideFacingSprite.")]
+    [Tooltip("Hysteresis margin to stop rapid sprite switching near diagonal movement.")]
     [Range(0f, 0.5f)]
     public float directionHysteresis = 0.15f;
-
-    [Tooltip("Minimum screen-space X delta (in pixels) required to update left/right facing.")]
-    public float minHorizontalScreenDelta = 2f;
 
     [Tooltip("Enable if the side sprite's original artwork faces left.")]
     public bool sideSpriteFacesLeft;
 
-    [Tooltip("Flip this if left/right facing is still reversed.")]
+    [Tooltip("Flip this if left/right facing still looks reversed.")]
     public bool invertFlipX;
 
     [Header("Optional Scale Animation")]
@@ -179,7 +176,7 @@ public class CustomerVisualAnimator : MonoBehaviour
             isSideFacing = false;
         }
 
-        if (horizontal >= minHorizontalScreenDelta)
+        if (horizontal > 0.001f)
         {
             facingLeft = screenDirection.x < 0f;
         }
