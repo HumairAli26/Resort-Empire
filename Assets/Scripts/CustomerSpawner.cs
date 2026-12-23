@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using TMPro;
 
 public class CustomerSpawner : MonoBehaviour
 {
@@ -52,6 +53,11 @@ public class CustomerSpawner : MonoBehaviour
 
     [Header("Animation")]
     public bool addVisualAnimatorIfMissing = true;
+
+    [Header("Visitors Counter")]
+    public TMP_Text visitorsText;
+
+    private int currentVisitors = 0;
 
     private readonly List<CustomerMovement> activeCustomers =
         new List<CustomerMovement>();
@@ -223,6 +229,8 @@ public class CustomerSpawner : MonoBehaviour
         // Preserve the existing pathfinding setup.
         movement.Setup(this, grid, gridManager);
         activeCustomers.Add(movement);
+        currentVisitors++;
+        UpdateVisitorsText();
 
         if (useGuestAI)
         {
@@ -286,8 +294,11 @@ public class CustomerSpawner : MonoBehaviour
     // Called by CustomerMovement.Finish().
     public void NPCFinished(CustomerMovement npc)
     {
-        if (npc != null)
-            activeCustomers.Remove(npc);
+        if (npc != null && activeCustomers.Remove(npc))
+        {
+            currentVisitors = Mathf.Max(0, currentVisitors - 1);
+            UpdateVisitorsText();
+        }
     }
 
     private void RemoveFinishedReferences()
@@ -307,6 +318,7 @@ public class CustomerSpawner : MonoBehaviour
         {
             if (!customer.IsMoving)
             {
+                // If the customer is not currently moving, have them walk to a random tile.
                 bool started = customer.WalkToRandomTile(null);
 
                 if (!started)
@@ -318,6 +330,14 @@ public class CustomerSpawner : MonoBehaviour
             {
                 yield return null;
             }
+        }
+    }
+
+    private void UpdateVisitorsText()
+    {
+        if (visitorsText != null)
+        {
+            visitorsText.text = "" + currentVisitors;
         }
     }
 }
