@@ -54,6 +54,12 @@ public class PlaceableItem : MonoBehaviour
             case "facility":
                 GameStatsManager.Instance.AddFacility();
                 break;
+            case "janitor":
+                GameStatsManager.Instance.AddJanitor();
+                break;
+            case "visitor":
+                GameStatsManager.Instance.AddVisitor();
+                break;
             default:
                 break;
         }
