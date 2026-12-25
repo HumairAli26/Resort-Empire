@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.ShaderGraph.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.ShaderGraph.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.ShaderGraph.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.ShaderGraph.Editor\Unity.ShaderGraph.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.ShaderGraph.Editor\Unity.ShaderGraph.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.ShaderGraph.Editor\Unity.ShaderGraph.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.ShaderGraph.Editor\Unity.ShaderGraph.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.ShaderGraph.Editor\Unity.Sh.1AC18AB2.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.ShaderGraph.Editor\Unity.ShaderGraph.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.ShaderGraph.Editor\Unity.ShaderGraph.Editor.pdb

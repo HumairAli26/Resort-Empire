@@ -275,8 +275,20 @@ public class CustomerMovement : MonoBehaviour
             waypoints.Enqueue(waypoint);
         }
 
-        // Final exact destination.
-        waypoints.Enqueue(world);
+        // Finish on the center of the nearest walkable tile. Do not append
+        // the raw target transform unconditionally: if that transform is
+        // inside a building, it creates a diagonal shortcut through obstacles.
+        Vector3 goalCenter = grid.GetCellCenterWorld(
+            new Vector3Int(goal.x, goal.y, 0));
+
+        // Only use the exact target when it is effectively on this tile's
+        // center. Reception/facility UseSpot transforms should be placed on
+        // a registered walkable tile, outside the building footprint.
+        if (Vector3.Distance(goalCenter, world) <= 0.15f &&
+            (path.Count == 0 || waypoints.Count == 0))
+        {
+            waypoints.Enqueue(world);
+        }
 
         onArrived = arrived;
 

@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Multiplayer.Center.Common.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Multiplayer.Center.Common.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Multiplayer.Center.Common.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Multiplayer.Center.Common\Unity.Multiplayer.Center.Common.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Multiplayer.Center.Common\Unity.Multiplayer.Center.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Multiplayer.Center.Common\Unity.Multiplayer.Center.Common.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Multiplayer.Center.Common\Unity.Multiplayer.Center.Common.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Multiplayer.Center.Common\Unity.Mu.EBD09922.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Multiplayer.Center.Common\Unity.Multiplayer.Center.Common.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Multiplayer.Center.Common\Unity.Multiplayer.Center.Common.pdb

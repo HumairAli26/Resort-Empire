@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Burst.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Burst.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Burst.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Burst.Editor\Unity.Burst.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Burst.Editor\Unity.Burst.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Burst.Editor\Unity.Burst.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Burst.Editor\Unity.Burst.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Burst.Editor\Unity.Bu.E97863D1.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Burst.Editor\Unity.Burst.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Burst.Editor\Unity.Burst.Editor.pdb

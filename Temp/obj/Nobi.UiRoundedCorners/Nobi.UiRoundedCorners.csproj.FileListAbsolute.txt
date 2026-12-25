@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Nobi.UiRoundedCorners.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Nobi.UiRoundedCorners.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Nobi.UiRoundedCorners.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Nobi.UiRoundedCorners\Nobi.UiRoundedCorners.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Nobi.UiRoundedCorners\Nobi.UiRoundedCorners.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Nobi.UiRoundedCorners\Nobi.UiRoundedCorners.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Nobi.UiRoundedCorners\Nobi.UiRoundedCorners.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Nobi.UiRoundedCorners\Nobi.UiR.2CE8345C.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Nobi.UiRoundedCorners\Nobi.UiRoundedCorners.dll
+D:\Game Dev\Resort Empire\Temp\obj\Nobi.UiRoundedCorners\Nobi.UiRoundedCorners.pdb

@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Mathematics.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Mathematics.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Mathematics.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Mathematics.Editor\Unity.Mathematics.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Mathematics.Editor\Unity.Mathematics.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Mathematics.Editor\Unity.Mathematics.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Mathematics.Editor\Unity.Mathematics.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Mathematics.Editor\Unity.Ma.902E1C65.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Mathematics.Editor\Unity.Mathematics.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Mathematics.Editor\Unity.Mathematics.Editor.pdb

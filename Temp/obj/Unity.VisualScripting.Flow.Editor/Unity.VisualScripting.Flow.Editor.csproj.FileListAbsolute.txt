@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow.Editor\Unity.VisualScripting.Flow.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow.Editor\Unity.VisualScripting.Flow.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow.Editor\Unity.VisualScripting.Flow.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow.Editor\Unity.VisualScripting.Flow.Editor.sourcelink.json

@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine\Unity.InferenceEngine.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine\Unity.InferenceEngine.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine\Unity.InferenceEngine.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine\Unity.InferenceEngine.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine\Unity.In.687EAD1B.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine\Unity.InferenceEngine.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine\Unity.InferenceEngine.pdb

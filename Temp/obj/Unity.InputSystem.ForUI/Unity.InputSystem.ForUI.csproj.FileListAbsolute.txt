@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InputSystem.ForUI.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InputSystem.ForUI.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InputSystem.ForUI.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InputSystem.ForUI\Unity.InputSystem.ForUI.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InputSystem.ForUI\Unity.InputSystem.ForUI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InputSystem.ForUI\Unity.InputSystem.ForUI.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InputSystem.ForUI\Unity.InputSystem.ForUI.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InputSystem.ForUI\Unity.In.15A74E86.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InputSystem.ForUI\Unity.InputSystem.ForUI.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InputSystem.ForUI\Unity.InputSystem.ForUI.pdb

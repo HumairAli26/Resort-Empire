@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.RenderPipeline.Universal.ShaderLibrary.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.RenderPipeline.Universal.ShaderLibrary.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipeline.Universal.ShaderLibrary\Unity.RenderPipeline.Universal.ShaderLibrary.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipeline.Universal.ShaderLibrary\Unity.RenderPipeline.Universal.ShaderLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipeline.Universal.ShaderLibrary\Unity.RenderPipeline.Universal.ShaderLibrary.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipeline.Universal.ShaderLibrary\Unity.RenderPipeline.Universal.ShaderLibrary.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipeline.Universal.ShaderLibrary\Unity.Re.D059AC1F.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipeline.Universal.ShaderLibrary\Unity.RenderPipeline.Universal.ShaderLibrary.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipeline.Universal.ShaderLibrary\Unity.RenderPipeline.Universal.ShaderLibrary.pdb

@@ -7,7 +7,7 @@ using UnityEngine;
 [RequireComponent(typeof(CustomerMovement))]
 public class GuestBrain : MonoBehaviour
 {
-    enum State { Entering, GoingToReception, CheckingIn, Idle, Navigating, Wandering, Using, Leaving }
+    enum State { Entering, GoingToReception, CheckingIn, GoingToRoom, Idle, Navigating, Wandering, Using, Leaving }
 
     [Serializable]
     public class Like
@@ -80,6 +80,8 @@ public class GuestBrain : MonoBehaviour
     Like targetLike;
     Vector3 entryPoint, exitPoint, receptionPoint;
     bool hasReceptionPoint;
+    bool wantsOvernight;
+    bool waitingAtReception;
     int cash;
     float age, idleTimer, useTimer, visitLimit;
 
@@ -114,8 +116,9 @@ public class GuestBrain : MonoBehaviour
         return result;
     }
 
-    /// `room` must already be reserved with room.TryEnter() by the spawner; null = day visitor.
-    public void Init(Vector3 entry, Vector3 exit, int startCash, List<Like> guestLikes, Facility room, Transform receptionSpot = null)
+    /// Overnight guests request a room at reception. A room is not reserved
+    /// until check-in finishes, so the guest never books one before arriving.
+    public void Init(Vector3 entry, Vector3 exit, int startCash, List<Like> guestLikes, bool requestOvernight, Transform receptionSpot = null)
     {
         move = GetComponent<CustomerMovement>();
         BindRenderers();
@@ -126,9 +129,11 @@ public class GuestBrain : MonoBehaviour
         int fallbackCash = Mathf.Max(1000, defaultStartCash);
         cash = startCash > 0 ? Mathf.Max(startCash, fallbackCash) : fallbackCash;
 
-        likes = guestLikes;
-        bookedRoom = room;
-        isOvernight = room != null;
+        likes = guestLikes ?? new List<Like>();
+        bookedRoom = null;
+        wantsOvernight = requestOvernight;
+        isOvernight = false;
+        waitingAtReception = false;
 
         if (receptionSpot != null)
         {
@@ -149,6 +154,15 @@ public class GuestBrain : MonoBehaviour
         visitLimit = UnityEngine.Random.Range(r.x, r.y);
         SetBubble(null);
         move.WalkDirect(entryPoint, OnEnteredResort);
+    }
+
+    // Backwards-compatible overload for any older scene script calling Init with a room.
+    // The supplied room is released and booking still happens at reception.
+    public void Init(Vector3 entry, Vector3 exit, int startCash, List<Like> guestLikes, Facility room, Transform receptionSpot = null)
+    {
+        if (room != null)
+            room.Leave();
+        Init(entry, exit, startCash, guestLikes, room != null, receptionSpot);
     }
 
     void BindRenderers()
@@ -191,30 +205,58 @@ public class GuestBrain : MonoBehaviour
 
     void OnEnteredResort()
     {
-        if (!isOvernight || bookedRoom == null)
-        {
-            state = State.Idle;
-            UpdateThoughtBubble();
-            return;
-        }
-
-        // Overnight guests first go to reception to get their room booking.
-        if (hasReceptionPoint)
+        // Day visitors can start enjoying facilities immediately. Overnight
+        // guests must visit reception before any room is selected/reserved.
+        if (wantsOvernight && hasReceptionPoint)
         {
             state = State.GoingToReception;
             UpdateThoughtBubble();
             if (move.WalkTo(receptionPoint, OnReachedReception))
                 return;
+
+            if (debugLog)
+                Debug.LogWarning("[Guest] Could not find a walkable route to reception. Treating this guest as a day visitor.", this);
+        }
+        else if (wantsOvernight && debugLog)
+        {
+            Debug.LogWarning("[Guest] Overnight guest has no Reception Spot assigned/found. Treating this guest as a day visitor.", this);
         }
 
-        GoToBookedRoom();
+        wantsOvernight = false;
+        isOvernight = false;
+        state = State.Idle;
+        UpdateThoughtBubble();
     }
 
     void OnReachedReception()
     {
         state = State.CheckingIn;
-        idleTimer = receptionWaitSeconds;
+        waitingAtReception = true;
+        idleTimer = Mathf.Max(0.1f, receptionWaitSeconds);
         UpdateThoughtBubble();
+    }
+
+    void BookRoomAtReception()
+    {
+        waitingAtReception = false;
+        Facility room = FacilityRegistry.FindFreeRoom();
+
+        // Reserve only after the guest reaches reception and completes check-in.
+        if (room == null || !room.TryEnter())
+        {
+            if (debugLog)
+                Debug.Log("[Guest] No rooms available after reception check-in; continuing as a day visitor.", this);
+            wantsOvernight = false;
+            isOvernight = false;
+            state = State.Idle;
+            idleTimer = 0.5f;
+            UpdateThoughtBubble();
+            return;
+        }
+
+        bookedRoom = room;
+        isOvernight = true;
+        GoToBookedRoom();
     }
 
     void GoToBookedRoom()
@@ -227,13 +269,16 @@ public class GuestBrain : MonoBehaviour
             return;
         }
 
-        state = State.CheckingIn;
+        state = State.GoingToRoom;
         UpdateThoughtBubble();
         if (!move.WalkTo(bookedRoom.UsePosition, OnCheckedIn))
         {
+            if (debugLog)
+                Debug.LogWarning("[Guest] No walkable route to booked room " + bookedRoom.name, this);
             bookedRoom.Leave();
             bookedRoom = null;
             isOvernight = false;
+            wantsOvernight = false;
             state = State.Idle;
             UpdateThoughtBubble();
         }
@@ -241,7 +286,7 @@ public class GuestBrain : MonoBehaviour
 
     void OnCheckedIn()
     {
-        // Room fee is charged upon leaving (checkout), not at check-in.
+        // Room fee is charged upon checkout, not when the guest reaches the room.
         state = State.Idle;
         idleTimer = 0.5f;
         UpdateThoughtBubble();
@@ -253,18 +298,18 @@ public class GuestBrain : MonoBehaviour
         float dt = Time.deltaTime;
         age += dt;
 
-        if (state != State.Using && state != State.Entering && state != State.GoingToReception && state != State.CheckingIn)
+        if (state != State.Using && state != State.Entering && state != State.GoingToReception && state != State.CheckingIn && state != State.GoingToRoom)
             foreach (var l in likes)
                 l.craving = Mathf.Min(100f, l.craving + l.strength * cravingPerSecond * dt);
 
-        if (state == State.CheckingIn && bookedRoom != null && !move.IsMoving)
+        if (state == State.CheckingIn && waitingAtReception && !move.IsMoving)
         {
             idleTimer -= dt;
             if (idleTimer <= 0f)
-                GoToBookedRoom();
+                BookRoomAtReception();
         }
 
-        if (state != State.Leaving && state != State.Entering && state != State.GoingToReception && state != State.CheckingIn)
+        if (state != State.Leaving && state != State.Entering && state != State.GoingToReception && state != State.CheckingIn && state != State.GoingToRoom)
         {
             bool broke = !isOvernight && cash < 5;
             bool unhappy = age > graceSeconds && Mood < leaveMood;
@@ -388,8 +433,13 @@ public class GuestBrain : MonoBehaviour
         state = State.Leaving;
         UpdateThoughtBubble();
 
-        bool ok = move.WalkTo(entryPoint, () => move.WalkDirect(exitPoint, move.Finish));
-        if (!ok) move.WalkDirect(exitPoint, move.Finish);
+        bool ok = move.WalkTo(entryPoint, () => move.WalkDirect(exitPoint, DestroySprite));
+        if (!ok) move.WalkDirect(exitPoint, DestroySprite);
+    }
+
+    void DestroySprite()
+    {
+        move.Finish();
     }
 
     void UpdateThoughtBubble()
@@ -407,7 +457,7 @@ public class GuestBrain : MonoBehaviour
             return;
         }
 
-        if (state == State.GoingToReception || state == State.CheckingIn)
+        if (state == State.GoingToReception || state == State.CheckingIn || state == State.GoingToRoom)
         {
             Sprite roomIcon = GetIconForType(FacilityType.Room);
             SetBubble(roomIcon != null ? roomIcon : defaultBubbleSprite, FacilityType.Room.ToString());

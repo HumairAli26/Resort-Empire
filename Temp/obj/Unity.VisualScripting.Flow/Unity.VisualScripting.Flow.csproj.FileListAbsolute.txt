@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.VisualScripting.Flow.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.VisualScripting.Flow.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.VisualScripting.Flow.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow\Unity.VisualScripting.Flow.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow\Unity.VisualScripting.Flow.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow\Unity.VisualScripting.Flow.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow\Unity.VisualScripting.Flow.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow\Unity.Vi.1C6A4B9F.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow\Unity.VisualScripting.Flow.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.Flow\Unity.VisualScripting.Flow.pdb

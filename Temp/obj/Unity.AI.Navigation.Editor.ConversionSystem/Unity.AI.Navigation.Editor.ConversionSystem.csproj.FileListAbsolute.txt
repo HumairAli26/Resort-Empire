@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation.Editor.ConversionSystem\Unity.AI.Navigation.Editor.ConversionSystem.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation.Editor.ConversionSystem\Unity.AI.Navigation.Editor.ConversionSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation.Editor.ConversionSystem\Unity.AI.Navigation.Editor.ConversionSystem.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation.Editor.ConversionSystem\Unity.AI.Navigation.Editor.ConversionSystem.sourcelink.json

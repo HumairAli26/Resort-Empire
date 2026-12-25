@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.MacBLAS.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.MacBLAS.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.MacBLAS.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.MacBLAS\Unity.InferenceEngine.MacBLAS.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.MacBLAS\Unity.InferenceEngine.MacBLAS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.MacBLAS\Unity.InferenceEngine.MacBLAS.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.MacBLAS\Unity.InferenceEngine.MacBLAS.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.MacBLAS\Unity.In.8E7ED1BF.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.MacBLAS\Unity.InferenceEngine.MacBLAS.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.MacBLAS\Unity.InferenceEngine.MacBLAS.pdb

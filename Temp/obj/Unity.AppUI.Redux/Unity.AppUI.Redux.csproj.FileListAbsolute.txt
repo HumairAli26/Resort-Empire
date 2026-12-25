@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.Redux.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.Redux.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.Redux.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux\Unity.AppUI.Redux.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux\Unity.AppUI.Redux.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux\Unity.AppUI.Redux.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux\Unity.AppUI.Redux.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux\Unity.Ap.2EC296EA.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux\Unity.AppUI.Redux.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux\Unity.AppUI.Redux.pdb

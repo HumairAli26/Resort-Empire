@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.iOSBLAS.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.iOSBLAS.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.iOSBLAS.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.iOSBLAS\Unity.InferenceEngine.iOSBLAS.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.iOSBLAS\Unity.InferenceEngine.iOSBLAS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.iOSBLAS\Unity.InferenceEngine.iOSBLAS.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.iOSBLAS\Unity.InferenceEngine.iOSBLAS.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.iOSBLAS\Unity.In.C1A6D9C6.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.iOSBLAS\Unity.InferenceEngine.iOSBLAS.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.iOSBLAS\Unity.InferenceEngine.iOSBLAS.pdb

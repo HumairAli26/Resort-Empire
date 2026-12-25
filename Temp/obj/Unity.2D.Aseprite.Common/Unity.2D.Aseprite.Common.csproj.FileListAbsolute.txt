@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Aseprite.Common\Unity.2D.Aseprite.Common.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Aseprite.Common\Unity.2D.Aseprite.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Aseprite.Common\Unity.2D.Aseprite.Common.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Aseprite.Common\Unity.2D.Aseprite.Common.sourcelink.json

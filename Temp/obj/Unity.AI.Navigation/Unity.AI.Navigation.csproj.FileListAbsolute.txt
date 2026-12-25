@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AI.Navigation.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AI.Navigation.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AI.Navigation.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation\Unity.AI.Navigation.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation\Unity.AI.Navigation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation\Unity.AI.Navigation.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation\Unity.AI.Navigation.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation\Unity.AI.2075E979.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation\Unity.AI.Navigation.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AI.Navigation\Unity.AI.Navigation.pdb
