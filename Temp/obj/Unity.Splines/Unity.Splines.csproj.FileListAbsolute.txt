@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Splines.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Splines.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Splines.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Splines\Unity.Splines.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Splines\Unity.Splines.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Splines\Unity.Splines.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Splines\Unity.Splines.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Splines\Unity.Sp.4992605E.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Splines\Unity.Splines.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Splines\Unity.Splines.pdb

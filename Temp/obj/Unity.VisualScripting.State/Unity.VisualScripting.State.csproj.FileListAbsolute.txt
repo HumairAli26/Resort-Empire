@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.State\Unity.VisualScripting.State.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.State\Unity.VisualScripting.State.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.State\Unity.VisualScripting.State.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualScripting.State\Unity.VisualScripting.State.sourcelink.json

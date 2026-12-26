@@ -258,19 +258,9 @@ public class CustomerSpawner : MonoBehaviour
                 likeStrengthRange
             );
 
-            Facility bookedRoom = null;
-
+            // Decide whether this guest wants an overnight stay, but do not
+            // reserve a room yet. GuestBrain books only after reception check-in.
             bool wantsRoom = Random.Range(0, 100) < overnightGuestChance;
-
-            if (wantsRoom)
-            {
-                Facility room = FacilityRegistry.FindFreeRoom();
-
-                if (room != null && room.TryEnter())
-                {
-                    bookedRoom = room;
-                }
-            }
 
             int minCash = Mathf.Max(0, startingCashRange.x);
             int maxCash = Mathf.Max(minCash, startingCashRange.y);
@@ -281,7 +271,7 @@ public class CustomerSpawner : MonoBehaviour
                 spawnPoint.position,
                 startingCash,
                 likes,
-                bookedRoom,
+                wantsRoom,
                 receptionSpot
             );
         }

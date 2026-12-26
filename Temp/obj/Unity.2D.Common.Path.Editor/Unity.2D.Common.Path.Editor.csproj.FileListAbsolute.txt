@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Common.Path.Editor\Unity.2D.Common.Path.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Common.Path.Editor\Unity.2D.Common.Path.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Common.Path.Editor\Unity.2D.Common.Path.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Common.Path.Editor\Unity.2D.Common.Path.Editor.sourcelink.json

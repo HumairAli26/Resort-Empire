@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux.Editor\Unity.AppUI.Redux.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux.Editor\Unity.AppUI.Redux.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux.Editor\Unity.AppUI.Redux.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Redux.Editor\Unity.AppUI.Redux.Editor.sourcelink.json

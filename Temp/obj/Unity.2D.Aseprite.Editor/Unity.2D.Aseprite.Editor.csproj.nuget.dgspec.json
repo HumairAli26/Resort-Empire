@@ -1,0 +1,2030 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Editor.csproj": {}
+  },
+  "projects": {
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Animation.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.Animation.Runtime.csproj",
+        "projectName": "Unity.2D.Animation.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Animation.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.Animation.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEngineBridge.001.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEngineBridge.001.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Common.csproj",
+        "projectName": "Unity.2D.Aseprite.Common",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Common.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.Aseprite.Common\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Editor.csproj",
+        "projectName": "Unity.2D.Aseprite.Editor",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Editor.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.Aseprite.Editor\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Common.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Aseprite.Common.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Editor.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Editor.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Tilemap.Editor.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Tilemap.Editor.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEditorBridge.001.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEditorBridge.001.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.2D.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.2D.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Editor.csproj",
+        "projectName": "Unity.2D.Common.Editor",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Editor.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.Common.Editor\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj",
+        "projectName": "Unity.2D.Common.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.Common.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj",
+        "projectName": "Unity.2D.Sprite.Editor",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.Sprite.Editor\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.SpriteShape.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.SpriteShape.Runtime.csproj",
+        "projectName": "Unity.2D.SpriteShape.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.SpriteShape.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.SpriteShape.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Common.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEngineBridge.001.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEngineBridge.001.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.2D.Tilemap.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.2D.Tilemap.Editor.csproj",
+        "projectName": "Unity.2D.Tilemap.Editor",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Tilemap.Editor.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.2D.Tilemap.Editor\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj",
+        "projectName": "Unity.Burst",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.Burst\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj",
+        "projectName": "Unity.Collections",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.Collections\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.InputSystem.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.InputSystem.csproj",
+        "projectName": "Unity.InputSystem",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.InputSystem.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.InputSystem\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEditorBridge.001.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEditorBridge.001.csproj",
+        "projectName": "Unity.InternalAPIEditorBridge.001",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEditorBridge.001.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.InternalAPIEditorBridge.001\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Sprite.Editor.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEngineBridge.001.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEngineBridge.001.csproj",
+        "projectName": "Unity.InternalAPIEngineBridge.001",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.InternalAPIEngineBridge.001.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.InternalAPIEngineBridge.001\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj",
+        "projectName": "Unity.Mathematics",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.Mathematics\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.RenderPipeline.Universal.ShaderLibrary.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipeline.Universal.ShaderLibrary.csproj",
+        "projectName": "Unity.RenderPipeline.Universal.ShaderLibrary",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipeline.Universal.ShaderLibrary.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.RenderPipeline.Universal.ShaderLibrary\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj",
+        "projectName": "Unity.RenderPipelines.Core.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.RenderPipelines.Core.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.InputSystem.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.InputSystem.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.Shared.csproj",
+        "projectName": "Unity.RenderPipelines.Core.Runtime.Shared",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.Shared.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.RenderPipelines.Core.Runtime.Shared\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.GPUDriven.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.GPUDriven.Runtime.csproj",
+        "projectName": "Unity.RenderPipelines.GPUDriven.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.GPUDriven.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.RenderPipelines.GPUDriven.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.2D.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.2D.Runtime.csproj",
+        "projectName": "Unity.RenderPipelines.Universal.2D.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.2D.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.RenderPipelines.Universal.2D.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.Animation.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.Animation.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.2D.SpriteShape.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.2D.SpriteShape.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipeline.Universal.ShaderLibrary.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipeline.Universal.ShaderLibrary.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Config.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Config.Runtime.csproj",
+        "projectName": "Unity.RenderPipelines.Universal.Config.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Config.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.RenderPipelines.Universal.Config.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj",
+        "projectName": "Unity.RenderPipelines.Universal.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.RenderPipelines.Universal.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipeline.Universal.ShaderLibrary.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipeline.Universal.ShaderLibrary.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.Shared.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Core.Runtime.Shared.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.GPUDriven.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.GPUDriven.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Config.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.RenderPipelines.Universal.Config.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.UnifiedRayTracing.Runtime.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.UnifiedRayTracing.Runtime.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\Unity.UnifiedRayTracing.Runtime.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\Unity.UnifiedRayTracing.Runtime.csproj",
+        "projectName": "Unity.UnifiedRayTracing.Runtime",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.UnifiedRayTracing.Runtime.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\Unity.UnifiedRayTracing.Runtime\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Burst.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Collections.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\Unity.Mathematics.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj",
+        "projectName": "UnityEditor.TestRunner",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\UnityEditor.TestRunner\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj",
+        "projectName": "UnityEditor.UI",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.UI.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\UnityEditor.UI\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEditor.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj"
+              },
+              "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+                "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj",
+        "projectName": "UnityEngine.TestRunner",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.TestRunner.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\UnityEngine.TestRunner\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj",
+        "projectName": "UnityEngine.UI",
+        "projectPath": "D:\\Game Dev\\Resort Empire\\UnityEngine.UI.csproj",
+        "packagesPath": "C:\\Users\\humai\\.nuget\\packages\\",
+        "outputPath": "D:\\Game Dev\\Resort Empire\\Temp\\obj\\UnityEngine.UI\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\humai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

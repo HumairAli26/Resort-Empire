@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.RenderPipelines.Core.Editor.Shared.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.RenderPipelines.Core.Editor.Shared.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.RenderPipelines.Core.Editor.Shared.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipelines.Core.Editor.Shared\Unity.RenderPipelines.Core.Editor.Shared.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipelines.Core.Editor.Shared\Unity.RenderPipelines.Core.Editor.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipelines.Core.Editor.Shared\Unity.RenderPipelines.Core.Editor.Shared.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipelines.Core.Editor.Shared\Unity.RenderPipelines.Core.Editor.Shared.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipelines.Core.Editor.Shared\Unity.Re.E4E0542E.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipelines.Core.Editor.Shared\Unity.RenderPipelines.Core.Editor.Shared.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.RenderPipelines.Core.Editor.Shared\Unity.RenderPipelines.Core.Editor.Shared.pdb

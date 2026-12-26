@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.Tokenization.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.Tokenization.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.Tokenization.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Tokenization\Unity.InferenceEngine.Tokenization.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Tokenization\Unity.InferenceEngine.Tokenization.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Tokenization\Unity.InferenceEngine.Tokenization.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Tokenization\Unity.InferenceEngine.Tokenization.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Tokenization\Unity.In.A2608CF8.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Tokenization\Unity.InferenceEngine.Tokenization.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Tokenization\Unity.InferenceEngine.Tokenization.pdb

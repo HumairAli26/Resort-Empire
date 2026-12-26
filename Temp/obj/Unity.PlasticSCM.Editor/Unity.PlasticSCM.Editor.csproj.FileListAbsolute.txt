@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.PlasticSCM.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.PlasticSCM.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.PlasticSCM.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.PlasticSCM.Editor\Unity.PlasticSCM.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.PlasticSCM.Editor\Unity.PlasticSCM.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.PlasticSCM.Editor\Unity.PlasticSCM.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.PlasticSCM.Editor\Unity.PlasticSCM.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.PlasticSCM.Editor\Unity.Pl.E83E23B1.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.PlasticSCM.Editor\Unity.PlasticSCM.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.PlasticSCM.Editor\Unity.PlasticSCM.Editor.pdb

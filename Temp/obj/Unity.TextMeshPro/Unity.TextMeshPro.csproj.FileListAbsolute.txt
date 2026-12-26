@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.TextMeshPro.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.TextMeshPro.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.TextMeshPro.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.TextMeshPro\Unity.TextMeshPro.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.TextMeshPro\Unity.TextMeshPro.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.TextMeshPro\Unity.TextMeshPro.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.TextMeshPro\Unity.TextMeshPro.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.TextMeshPro\Unity.Te.CCFCADDC.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.TextMeshPro\Unity.TextMeshPro.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.TextMeshPro\Unity.TextMeshPro.pdb

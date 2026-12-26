@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.2D.Tilemap.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.2D.Tilemap.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.2D.Tilemap.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Tilemap.Editor\Unity.2D.Tilemap.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Tilemap.Editor\Unity.2D.Tilemap.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Tilemap.Editor\Unity.2D.Tilemap.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Tilemap.Editor\Unity.2D.Tilemap.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Tilemap.Editor\Unity.2D.E70AC871.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Tilemap.Editor\Unity.2D.Tilemap.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.2D.Tilemap.Editor\Unity.2D.Tilemap.Editor.pdb

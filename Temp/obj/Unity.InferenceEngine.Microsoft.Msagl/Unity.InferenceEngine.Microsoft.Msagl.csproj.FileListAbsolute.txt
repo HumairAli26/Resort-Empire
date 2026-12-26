@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.Microsoft.Msagl.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.Microsoft.Msagl.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.InferenceEngine.Microsoft.Msagl.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Microsoft.Msagl\Unity.InferenceEngine.Microsoft.Msagl.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Microsoft.Msagl\Unity.InferenceEngine.Microsoft.Msagl.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Microsoft.Msagl\Unity.InferenceEngine.Microsoft.Msagl.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Microsoft.Msagl\Unity.InferenceEngine.Microsoft.Msagl.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Microsoft.Msagl\Unity.In.76925F12.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Microsoft.Msagl\Unity.InferenceEngine.Microsoft.Msagl.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InferenceEngine.Microsoft.Msagl\Unity.InferenceEngine.Microsoft.Msagl.pdb

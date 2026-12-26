@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.VisualStudio.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.VisualStudio.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.VisualStudio.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualStudio.Editor\Unity.VisualStudio.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualStudio.Editor\Unity.VisualStudio.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualStudio.Editor\Unity.VisualStudio.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualStudio.Editor\Unity.VisualStudio.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualStudio.Editor\Unity.Vi.22C8F97C.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualStudio.Editor\Unity.VisualStudio.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.VisualStudio.Editor\Unity.VisualStudio.Editor.pdb

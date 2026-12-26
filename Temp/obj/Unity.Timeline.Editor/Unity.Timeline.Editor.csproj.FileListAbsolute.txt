@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Timeline.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Timeline.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Timeline.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Timeline.Editor\Unity.Timeline.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Timeline.Editor\Unity.Timeline.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Timeline.Editor\Unity.Timeline.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Timeline.Editor\Unity.Timeline.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Timeline.Editor\Unity.Ti.5D0259EF.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Timeline.Editor\Unity.Timeline.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Timeline.Editor\Unity.Timeline.Editor.pdb

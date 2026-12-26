@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\NavMeshPlus.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\NavMeshPlus.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\NavMeshPlus.pdb
+D:\Game Dev\Resort Empire\Temp\obj\NavMeshPlus\NavMeshPlus.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\NavMeshPlus\NavMeshPlus.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\NavMeshPlus\NavMeshPlus.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\NavMeshPlus\NavMeshPlus.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\NavMeshPlus\NavMeshP.BA62C3B4.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\NavMeshPlus\NavMeshPlus.dll
+D:\Game Dev\Resort Empire\Temp\obj\NavMeshPlus\NavMeshPlus.pdb

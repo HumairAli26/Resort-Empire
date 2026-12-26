@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Rider.Editor.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Rider.Editor.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.Rider.Editor.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Rider.Editor\Unity.Rider.Editor.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Rider.Editor\Unity.Rider.Editor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Rider.Editor\Unity.Rider.Editor.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Rider.Editor\Unity.Rider.Editor.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Rider.Editor\Unity.Ri.18F3507A.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Rider.Editor\Unity.Rider.Editor.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.Rider.Editor\Unity.Rider.Editor.pdb

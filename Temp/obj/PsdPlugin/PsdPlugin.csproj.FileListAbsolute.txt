@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\PsdPlugin\PsdPlugin.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\PsdPlugin\PsdPlugin.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\PsdPlugin\PsdPlugin.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\PsdPlugin\PsdPlugin.sourcelink.json

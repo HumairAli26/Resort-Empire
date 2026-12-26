@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.Undo.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.Undo.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.Undo.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Undo\Unity.AppUI.Undo.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Undo\Unity.AppUI.Undo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Undo\Unity.AppUI.Undo.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Undo\Unity.AppUI.Undo.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Undo\Unity.Ap.1CD5D8B6.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Undo\Unity.AppUI.Undo.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.Undo\Unity.AppUI.Undo.pdb

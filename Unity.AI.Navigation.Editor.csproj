@@ -32,11 +32,12 @@
     <NoStdLib>true</NoStdLib>
     <NoConfig>true</NoConfig>
     <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <DisableImplicitFrameworkDefines>true</DisableImplicitFrameworkDefines>
     <MSBuildWarningsAsMessages>MSB3277</MSBuildWarningsAsMessages>
   </PropertyGroup>
   <PropertyGroup>
     <UnityProjectGenerator>Package</UnityProjectGenerator>
-    <UnityProjectGeneratorVersion>2.0.26</UnityProjectGeneratorVersion>
+    <UnityProjectGeneratorVersion>2.0.31</UnityProjectGeneratorVersion>
     <UnityProjectGeneratorStyle>SDK</UnityProjectGeneratorStyle>
     <UnityProjectType>Editor:5</UnityProjectType>
     <UnityBuildTarget>StandaloneWindows64:19</UnityBuildTarget>
@@ -49,20 +50,20 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavMeshLinkEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\AssemblyInfo.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavMeshSurfaceEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavMeshModifierVolumeEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavigationOverlay.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavMeshModifierEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavigationPreferences.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavMeshAssetManager.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavigationWindow.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavMeshComponentsGUIUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\NavMeshSurfaceSelectionTracker.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavMeshLinkEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\AssemblyInfo.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavMeshSurfaceEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavMeshModifierVolumeEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavigationOverlay.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavMeshModifierEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavigationPreferences.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavMeshAssetManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavigationWindow.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavMeshComponentsGUIUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\NavMeshSurfaceSelectionTracker.cs" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Library\PackageCache\com.unity.ai.navigation@a9c5744fc1de\Editor\Unity.AI.Navigation.Editor.asmdef" />
+    <None Include="Library\PackageCache\com.unity.ai.navigation@bb03111bde40\Editor\Unity.AI.Navigation.Editor.asmdef" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -650,7 +651,7 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.YamlDotNet">
-      <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
@@ -662,19 +663,19 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Plastic.Antlr3.Runtime">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@1ec4e416a4af\Lib\Editor\Unity.Plastic.Antlr3.Runtime.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@a5329f833fa8\Lib\Editor\Unity.Plastic.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Plastic.Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@1ec4e416a4af\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@a5329f833fa8\Lib\Editor\Unity.Plastic.Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="log4netPlastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@1ec4e416a4af\Lib\Editor\log4netPlastic.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@a5329f833fa8\Lib\Editor\log4netPlastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.IonicZip">
-      <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="System.IO.Hashing">
@@ -682,11 +683,11 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="unityplastic">
-      <HintPath>Library\PackageCache\com.unity.collab-proxy@1ec4e416a4af\Lib\Editor\unityplastic.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.collab-proxy@a5329f833fa8\Lib\Editor\unityplastic.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
-      <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Newtonsoft.Json">
@@ -694,7 +695,7 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.TextureAssets">
-      <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\EditorAssetResources\Unity.VisualScripting.TextureAssets.dll</HintPath>
+      <HintPath>Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c\Editor\VisualScripting.Core\EditorAssetResources\Unity.VisualScripting.TextureAssets.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Mono.Cecil">

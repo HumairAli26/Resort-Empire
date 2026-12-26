@@ -1,0 +1,10 @@
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.InternalAPIBridge.deps.json
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.InternalAPIBridge.dll
+D:\Game Dev\Resort Empire\Temp\bin\Debug\Unity.AppUI.InternalAPIBridge.pdb
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.InternalAPIBridge\Unity.AppUI.InternalAPIBridge.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.InternalAPIBridge\Unity.AppUI.InternalAPIBridge.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.InternalAPIBridge\Unity.AppUI.InternalAPIBridge.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.InternalAPIBridge\Unity.AppUI.InternalAPIBridge.sourcelink.json
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.InternalAPIBridge\Unity.Ap.40897AFB.Up2Date
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.InternalAPIBridge\Unity.AppUI.InternalAPIBridge.dll
+D:\Game Dev\Resort Empire\Temp\obj\Unity.AppUI.InternalAPIBridge\Unity.AppUI.InternalAPIBridge.pdb

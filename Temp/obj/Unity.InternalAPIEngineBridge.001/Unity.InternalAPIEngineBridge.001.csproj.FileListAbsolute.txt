@@ -1,0 +1,4 @@
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InternalAPIEngineBridge.001\Unity.InternalAPIEngineBridge.001.csproj.AssemblyReference.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InternalAPIEngineBridge.001\Unity.InternalAPIEngineBridge.001.GeneratedMSBuildEditorConfig.editorconfig
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InternalAPIEngineBridge.001\Unity.InternalAPIEngineBridge.001.csproj.CoreCompileInputs.cache
+D:\Game Dev\Resort Empire\Temp\obj\Unity.InternalAPIEngineBridge.001\Unity.InternalAPIEngineBridge.001.sourcelink.json
